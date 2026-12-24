@@ -1,428 +1,705 @@
 <!doctype html>
-<html lang="en-CA" class="no-js">
+<html lang="en-GB" class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Integrated Health Clinic</title>
-<meta name="description" content="">
+<title>Back 2 Well-Being | Osteopathy, Physiotherapy and Massage in Ealing W5</title>
+<meta name="description" content="Osteopathy, physiotherapy, massage, reflexology and scar therapy at 312 Northfield Avenue, Ealing. Free 20-minute assessments for new patients. Book online.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2323403A'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='17' fill='%23F6F2EB'%3EB2%3C/text%3E%3C/svg%3E">
 <meta name="theme-color" content="#F6F2EB">
 
 <!--
   ============================================================================
   CLINIC CONTENT: EDIT EVERYTHING HERE
   ============================================================================
-  All text, clinicians, services, hours and links live in this one object.
-  You should never need to touch the HTML/CSS below to change content.
+  All text, practitioners, treatments, prices and links live in this one object.
 
   Quick tips
-  - Photos: set `src` to an image path or URL (e.g. "images/hannah.jpg").
-    Leave it "" to show a tidy placeholder frame instead.
-    Ideal sizes: clinician portraits 4:5 (e.g. 1200x1500), hero 4:5, rooms 4:5.
+  - Booking: `discipline`, treatment `id` and `staffId` are the clinic's own Jane numbers.
+    They build the Book links, for example #/discipline/1/treatment/7 or #/staff_member/2.
+  - `callToBook: true` turns a Book link into a phone link.
+  - Photos: set `src` to an image path or URL. Leave it "" to show a tidy placeholder.
+    Ideal sizes: portraits 4:5 (e.g. 1200x1500), hero 4:5.
   - `*text*` inside headings renders in the italic accent style.
-  - `{count}` in hero.intro is replaced with the number of clinicians (in words).
-  - Clinician `discipline` must match a service `id`.
-  - Hours use 24-hour "HH:MM". Use { day: "Sunday", closed: true } for closed days.
-  - Testimonials: leave `quote` empty to show a clearly-marked placeholder slot.
+  - Not published by the clinic yet, so not shown: opening hours, parking, transport,
+    insurers, reviews and social links.
   ============================================================================
 -->
 <script>
 window.CLINIC = {
-  name: "Alder & Stone",
-  descriptor: "Integrated Health Clinic",
+  name: "Back 2 Well-Being",
+  descriptor: "Clinic in Ealing W5",
   seo: {
-    title: "Alder & Stone | Physiotherapy, Chiropractic, Massage & Psychotherapy in Toronto",
-    description: "Physiotherapy, chiropractic, registered massage therapy, naturopathic medicine and psychotherapy on Queen Street East, Toronto. Direct billing, evening and Saturday appointments."
+    title: "Back 2 Well-Being | Osteopathy, Physiotherapy and Massage in Ealing W5",
+    description: "Osteopathy, physiotherapy, massage, reflexology and scar therapy at 312 Northfield Avenue, Ealing. Free 20-minute assessments for new patients. Book online."
   },
-
-  phone: "(416) 555-0142",
-  phoneHref: "+14165550142",
-  email: "hello@alderandstone.example",
-  address: {
-    street: "123 Placeholder Avenue, Suite 200",
-    city: "Toronto",
-    province: "ON",
-    postal: "M4M 0A0"
+  phone: "020 8567 0251",
+  phoneHref: "+442085670251",
+  email: "admin@back2well-being.com",
+  address: { street: "312 Northfield Avenue", area: "Ealing", city: "London", postal: "W5 4UB" },
+  booking: {
+    url: "https://back2well-being.janeapp.co.uk",
+    availability: "https://back2well-being.janeapp.co.uk/locations/back-2-well-being-ealing/book/month",
+    signIn: "https://back2well-being.janeapp.co.uk/login",
+    giftCards: "https://back2well-being.janeapp.co.uk/online_gift_cards/new"
   },
-  timezone: "America/Toronto",
-
-  // Your online booking system (Jane, Cliniko, Noterro, etc.)
-  bookingUrl: "https://booking.example.com",
-
   hero: {
-    eyebrow: "Integrated health clinic · Queen Street East, Toronto",
-    headline: "Relief from pain and injury, from a team that *works together*.",
-    intro: "Our {count} registered clinicians work side by side under one roof, with early, evening and Saturday appointments and direct billing to most insurance plans.",
+    eyebrow: "Multidisciplinary clinic · Ealing W5",
+    headline: "Move better. *Feel better.*",
+    intro: "Osteopathy, physiotherapy, massage and complementary therapies on Northfield Avenue, Ealing, tailored to you.",
     primaryCta: "Book an appointment",
-    secondaryCta: "Meet our team",
-    highlights: [
-      "Direct billing to most insurance plans",
-      "Early, evening & Saturday appointments",
-      "Step-free, wheelchair-accessible clinic"
-    ],
-    image: {
-      src: "",
-      alt: "A calm, sunlit treatment room with a wooden treatment table and plants by the window",
-      label: "Photo · Clinic interior"
-    }
+    highlights: ["Free 20-minute osteopathy and physiotherapy assessments", "Live appointment times online", "312 Northfield Avenue, Ealing"],
+    image: { src: "", alt: "Clinic interior", label: "Photo · Clinic interior" }
   },
-
   sections: {
     services: {
-      eyebrow: "What we treat",
-      title: "Five disciplines, *one coordinated plan*.",
-      lede: "Whether you're recovering from an injury, living with ongoing pain or simply feeling run down, our clinicians share notes (with your permission) so your care fits together."
+      eyebrow: "What we offer",
+      title: "Eight services, *built around you*.",
+      lede: "Back 2 Well-Being brings osteopaths, a physiotherapist, massage and complementary therapists and an aesthetics practitioner together in one West London clinic. Your treatment is built around your needs, whether you are recovering from an injury, living with aches and pains, or making time to unwind."
+    },
+    offers: {
+      eyebrow: "Current offers",
+      title: "Start with a *free assessment*.",
+      lede: "Introductory prices for your first visit. Choose one to see the details and book."
+    },
+    prices: {
+      eyebrow: "Prices",
+      title: "Find it, *book it*.",
+      lede: "Every appointment, with its length, price and who offers it. Choose Book to pick who you see, then go straight to live times."
     },
     team: {
-      eyebrow: "Our clinicians",
+      eyebrow: "Our team",
       title: "Meet the people who'll *look after you*.",
-      lede: "Every clinician is registered with their Ontario regulatory college. Browse by discipline, read their full bios, or call us and we'll help you choose."
+      lede: "Browse by service, read each person's bio, then book directly with them. Some practitioners treat female patients only, so please confirm your booking with the practitioner concerned."
     },
     visit: {
-      eyebrow: "Your first visit",
-      title: "What to expect, *step by step*.",
-      lede: "First appointments can feel like a lot, especially when you're in pain. Here's exactly how it works, so there are no surprises."
+      eyebrow: "Before you book",
+      title: "From here to *your appointment*.",
+      lede: "Booking, patient accounts and gift cards are handled on our Jane booking page."
     },
-    insurance: {
-      eyebrow: "Insurance & direct billing",
-      title: "We bill your insurer directly, so *you don't have to*.",
-      lede: "Most extended health plans cover our services. Where we can, we submit your claim at the end of your visit, so you only pay the portion your plan doesn't cover."
-    },
-    reviews: {
-      eyebrow: "Patient experiences",
-      title: "In our patients' *own words*.",
-      lede: ""
-    },
-    location: {
-      eyebrow: "Visit us",
-      title: "Easy to find, *easy to get into*.",
-      lede: ""
-    }
+    location: { eyebrow: "Visit us", title: "Find us on *Northfield Avenue*.", lede: "" }
   },
-
   services: [
+    {
+      id: "osteopathy",
+      name: "Osteopathy",
+      discipline: 1,
+      summary: "Hands-on treatment for aches, pains, muscle tension and restricted movement. Your osteopath may use light manipulation, myofascial release, massage and neuromuscular techniques.",
+      visit: "Your first visit covers your medical history and a postural and spinal examination, leading to a diagnosis and treatment.",
+      includes: ["Light manipulation", "Myofascial release", "Massage", "Neuromuscular techniques", "Cranial osteopathy", "Paediatric"],
+      first: "Initial consultation, 60 min, from £100",
+      treatments: [
+        {
+          id: 7,
+          name: "Free Osteo Assessment",
+          min: 20,
+          price: "Free",
+          staff: ["jula-needham", "dusan-panic", "anna-kwiecinska"],
+          note: "New osteopathy patients only",
+          offer: true
+        },
+        { id: 1, name: "Initial consultation with Principal Osteopath", min: 60, price: "£115", staff: ["nadia-alibhai"] },
+        { id: 22, name: "Initial consultation", min: 60, price: "£100", staff: ["anna-kwiecinska", "jula-needham", "dusan-panic"] },
+        { id: 33, name: "Follow-up with Principal Osteopath", min: 60, price: "£160", staff: ["nadia-alibhai"] },
+        { id: 4, name: "Follow-up with Principal Osteopath", min: 30, price: "£80", staff: ["nadia-alibhai"] },
+        { id: 34, name: "Follow-up", min: 60, price: "£140", staff: ["anna-kwiecinska", "jula-needham", "dusan-panic"] },
+        { id: 23, name: "Follow-up", min: 30, price: "£70", staff: ["anna-kwiecinska", "jula-needham", "dusan-panic"] },
+        { id: 24, name: "Paediatric initial consultation", min: 60, price: "£100", staff: ["anna-kwiecinska"] },
+        {
+          id: 25,
+          name: "Paediatric follow-up",
+          min: 30,
+          price: "£70",
+          staff: ["anna-kwiecinska", "jula-needham", "dusan-panic"],
+          note: "After an initial consultation"
+        },
+        { id: 26, name: "Cranial osteopathy", min: 60, price: "£100", staff: ["anna-kwiecinska"] }
+      ]
+    },
     {
       id: "physiotherapy",
       name: "Physiotherapy",
-      practitioner: ["physiotherapist", "physiotherapists"],
-      summary: "Assessment, hands-on treatment and a clear exercise plan to help you recover from injury or surgery and move with confidence again.",
-      treats: ["Back & neck pain", "Sports injuries", "Post-surgical rehab", "Sprains & strains", "Pelvic health", "Dizziness & vertigo"],
-      session: "45–60 min",
-      coverage: "Covered by most extended health plans"
-    },
-    {
-      id: "chiropractic",
-      name: "Chiropractic",
-      practitioner: ["chiropractor", "chiropractors"],
-      summary: "Spine and joint assessment with gentle adjustments, soft-tissue work and practical movement advice for back, neck and joint pain.",
-      treats: ["Low back pain", "Neck pain & stiffness", "Tension headaches", "Sciatica", "Pregnancy-related back pain"],
-      session: "20–45 min",
-      coverage: "Covered by most extended health plans"
+      discipline: 14,
+      summary: "Personalised care to help you regain mobility and reduce pain after injury or surgery, or while managing a long-term condition.",
+      visit: "Your first visit includes a full history, a tailored examination, treatment and a rehabilitation plan. Follow-ups may include manual therapy and an exercise plan.",
+      includes: ["Full history", "Tailored examination", "Manual therapy", "Exercise plan"],
+      first: "Initial consultation with treatment, 60 min, £100",
+      treatments: [
+        {
+          id: 81,
+          name: "Free Physiotherapy Assessment",
+          min: 20,
+          price: "Free",
+          staff: ["aditi-mathur"],
+          note: "New physiotherapy patients only",
+          offer: true
+        },
+        { id: 82, name: "Initial consultation with treatment", min: 60, price: "£100", staff: ["aditi-mathur"] },
+        { id: 83, name: "Follow-up", min: 45, price: "£70", staff: ["aditi-mathur"] }
+      ]
     },
     {
       id: "massage",
       name: "Massage Therapy",
-      practitioner: ["massage therapist", "massage therapists"],
-      summary: "Therapeutic massage from registered massage therapists to ease muscle tension, support injury recovery and help you manage pain.",
-      treats: ["Muscle tension", "Desk & posture strain", "Jaw (TMJ) pain", "Pregnancy", "Sports recovery"],
-      session: "30, 45, 60 or 90 min",
-      coverage: "Covered by most plans (RMT receipts)"
+      short: "Massage",
+      discipline: 2,
+      summary: "Time to relax, ease tension or support your recovery. Choose from relaxation, holistic, deep tissue, sports, pregnancy, Thai table, hot stone and dry cupping.",
+      includes: ["Relaxation", "Holistic", "Deep tissue", "Sports", "Pregnancy", "Thai table", "Hot stone", "Dry cupping"],
+      first: "Introductory massage, 55 min, £55",
+      surcharge: "Add £5 for massage with Melinda or Anna.",
+      after: "Dry cupping can be added to selected treatments for £10.",
+      treatments: [
+        {
+          id: 176,
+          name: "Promo: deep tissue or sports massage with Michael",
+          min: 60,
+          price: "£45",
+          staff: ["michael-king"],
+          offer: true
+        },
+        {
+          id: 8,
+          name: "Introductory offer",
+          min: 55,
+          price: "£55",
+          staff: ["valeria-ruggiero", "dusan-panic", "aditi-mathur", "michael-king"],
+          note: "First session with that therapist only",
+          offer: true
+        },
+        {
+          id: 13,
+          name: "Relaxation",
+          min: 30,
+          price: "£40",
+          staff: ["melinda-besenyoi-katona", "anna-kwiecinska", "dusan-panic", "michael-king", "valeria-ruggiero"]
+        },
+        {
+          id: 14,
+          name: "Relaxation",
+          min: 60,
+          price: "£70",
+          staff: ["melinda-besenyoi-katona", "anna-kwiecinska", "dusan-panic", "michael-king", "valeria-ruggiero"]
+        },
+        {
+          id: 60,
+          name: "Relaxation",
+          min: 90,
+          price: "£105",
+          staff: ["melinda-besenyoi-katona", "anna-kwiecinska", "dusan-panic", "michael-king", "valeria-ruggiero"]
+        },
+        { id: 38, name: "Holistic", min: 30, price: "£40", staff: ["anna-kwiecinska", "melinda-besenyoi-katona", "valeria-ruggiero"] },
+        { id: 27, name: "Holistic", min: 60, price: "£70", staff: ["anna-kwiecinska", "melinda-besenyoi-katona", "valeria-ruggiero"] },
+        {
+          id: 11,
+          name: "Deep tissue",
+          min: 30,
+          price: "£40",
+          staff: ["valeria-ruggiero", "melinda-besenyoi-katona", "anna-kwiecinska", "michael-king", "dusan-panic", "aditi-mathur"]
+        },
+        {
+          id: 12,
+          name: "Deep tissue",
+          min: 60,
+          price: "£70",
+          staff: ["valeria-ruggiero", "melinda-besenyoi-katona", "anna-kwiecinska", "michael-king", "dusan-panic", "aditi-mathur"]
+        },
+        { id: 17, name: "Sports", min: 30, price: "£40", staff: ["michael-king", "aditi-mathur", "dusan-panic", "anna-kwiecinska"] },
+        { id: 18, name: "Sports", min: 60, price: "£70", staff: ["michael-king", "aditi-mathur", "dusan-panic", "anna-kwiecinska"] },
+        { id: 41, name: "Pregnancy", min: 30, price: "£40", staff: ["anna-kwiecinska", "melinda-besenyoi-katona"] },
+        { id: 32, name: "Pregnancy", min: 60, price: "£70", staff: ["anna-kwiecinska", "melinda-besenyoi-katona"] },
+        { id: 88, name: "Thai table massage", min: 60, price: "£75", staff: ["melinda-besenyoi-katona"] },
+        { id: 133, name: "Thai foot and leg massage", min: 30, price: "£45", staff: ["anna-kwiecinska", "melinda-besenyoi-katona"] },
+        { id: 152, name: "Resilience hot stone massage", min: 60, price: "£70", staff: ["anna-kwiecinska"], note: "With scalp massage" },
+        {
+          id: 153,
+          name: "Express face, head and neck massage",
+          min: 30,
+          price: "£40",
+          staff: ["melinda-besenyoi-katona", "anna-kwiecinska"]
+        },
+        { id: 43, name: "Dry cupping", min: 30, price: "£45", staff: ["melinda-besenyoi-katona"], note: "One or two areas" },
+        {
+          id: 174,
+          name: "Dry cupping massage",
+          min: 60,
+          price: "£80",
+          staff: ["melinda-besenyoi-katona"],
+          note: "Full body or several areas"
+        },
+        {
+          id: 56,
+          name: "Recovery session",
+          min: 60,
+          price: "£75",
+          staff: ["aditi-mathur", "michael-king", "anna-kwiecinska"],
+          note: "May include sports massage, dry cupping, Gua Sha and acupuncture"
+        },
+        { id: 175, name: "Compression boots, intro price", min: 30, price: "£35", staff: ["valeria-ruggiero"] }
+      ]
     },
     {
-      id: "naturopathy",
-      name: "Naturopathic Medicine",
-      practitioner: ["naturopathic doctor", "naturopathic doctors"],
-      summary: "A licensed naturopathic doctor looks at diet, sleep, stress and lab work alongside your other care to support long-term health.",
-      treats: ["Digestive concerns", "Fatigue", "Hormonal health", "Stress & sleep", "Skin conditions"],
-      session: "Initial 60 min, follow-ups 30 min",
-      coverage: "Covered by many extended health plans"
+      id: "reflexology",
+      name: "Reflexology",
+      discipline: 3,
+      summary: "Gentle pressure applied to points on the feet, hands or face to encourage deep relaxation. Sessions can combine areas, and pregnancy and post-natal appointments are available.",
+      includes: ["Feet", "Hands", "Face", "Pregnancy and post-natal"],
+      first: "Introductory offer with consultation, 60 min, £55",
+      surcharge: "Add £5 for reflexology with Melinda, including introductory offers.",
+      treatments: [
+        {
+          id: 77,
+          name: "Introductory offer with consultation",
+          min: 60,
+          price: "£55",
+          staff: ["melinda-besenyoi-katona", "anna-kwiecinska"],
+          note: "Short form to complete",
+          offer: true
+        },
+        { id: 75, name: "Follow-up", min: 60, price: "£70", staff: ["anna-kwiecinska", "melinda-besenyoi-katona"] },
+        {
+          id: 145,
+          name: "Reflexology: face, hands and/or feet",
+          min: 90,
+          price: "£105",
+          staff: ["melinda-besenyoi-katona", "anna-kwiecinska"]
+        },
+        { id: 54, name: "Pregnancy and post-natal", min: 60, price: "£70", staff: ["anna-kwiecinska", "melinda-besenyoi-katona"] },
+        {
+          id: 76,
+          name: "Facial therapy: mapping, reflexology and massage",
+          min: 55,
+          price: "£70",
+          staff: ["anna-kwiecinska", "melinda-besenyoi-katona"]
+        },
+        {
+          id: 78,
+          name: "Facial therapy and hand reflexology",
+          min: 90,
+          price: "£105",
+          staff: ["melinda-besenyoi-katona", "anna-kwiecinska"]
+        },
+        {
+          id: 79,
+          name: "Hand reflexology follow-up",
+          min: 30,
+          price: "£40",
+          staff: ["melinda-besenyoi-katona", "anna-kwiecinska"],
+          note: "After a 1-hour initial consultation"
+        },
+        { id: 80, name: "Foot and facial reflexology (Bergman Method)", min: 90, price: "£105", staff: ["anna-kwiecinska"] }
+      ]
     },
     {
-      id: "psychotherapy",
-      name: "Psychotherapy",
-      practitioner: ["psychotherapist", "psychotherapists"],
-      summary: "Confidential, evidence-based talk therapy for anxiety, low mood and burnout, including support for living with chronic pain.",
-      treats: ["Anxiety", "Depression & low mood", "Burnout & stress", "Chronic pain", "Life transitions"],
-      session: "50 min · in person or virtual",
-      coverage: "Coverage varies; check your plan"
+      id: "lymphatic-drainage",
+      name: "Lymphatic Drainage",
+      discipline: 10,
+      summary: "Choose between two styles. Manual lymphatic drainage is slow and gentle and uses no oil. Brazilian lymphatic drainage is faster, uses lotion or oil and adds shaping massage. It can be combined with maderotherapy, which uses shaped wooden tools.",
+      includes: ["Manual", "Brazilian", "Maderotherapy"],
+      first: "Brazilian intro rate, 60 min, £70",
+      surcharge: "Add £5 for lymphatic drainage with Melinda, including introductory offers.",
+      treatments: [
+        { id: 19, name: "Lymphatic drainage", min: 30, price: "£40", staff: ["melinda-besenyoi-katona", "anna-kwiecinska"] },
+        { id: 20, name: "Lymphatic drainage", min: 60, price: "£70", staff: ["anna-kwiecinska", "melinda-besenyoi-katona"] },
+        {
+          id: 47,
+          name: "Brazilian, intro rate",
+          min: 60,
+          price: "£70",
+          staff: ["melinda-besenyoi-katona", "valeria-ruggiero"],
+          note: "First session with that therapist only",
+          offer: true
+        },
+        { id: 51, name: "Brazilian, stomach area", min: 30, price: "£50", staff: ["melinda-besenyoi-katona", "valeria-ruggiero"] },
+        { id: 46, name: "Brazilian", min: 60, price: "£90", staff: ["valeria-ruggiero", "melinda-besenyoi-katona"] },
+        { id: 50, name: "Brazilian", min: 90, price: "£125", staff: ["valeria-ruggiero", "melinda-besenyoi-katona"] },
+        {
+          id: 149,
+          name: "Brazilian with maderotherapy, intro",
+          min: 60,
+          price: "£80",
+          staff: ["melinda-besenyoi-katona"],
+          note: "Up to 3 areas",
+          offer: true
+        },
+        { id: 146, name: "Brazilian with maderotherapy", min: 30, price: "£60", staff: ["melinda-besenyoi-katona"], note: "1 area" },
+        {
+          id: 147,
+          name: "Brazilian with maderotherapy",
+          min: 60,
+          price: "£100",
+          staff: ["melinda-besenyoi-katona"],
+          note: "Up to 3 areas"
+        },
+        { id: 148, name: "Brazilian with maderotherapy", min: 90, price: "£140", staff: ["melinda-besenyoi-katona"], note: "Full body" }
+      ]
+    },
+    {
+      id: "reiki",
+      name: "Reiki and Energy Healing",
+      short: "Reiki",
+      discipline: 6,
+      summary: "A gentle, deeply relaxing session that may draw on RASA Reiki, Seichem and Violet Flame healing.",
+      includes: ["RASA Reiki", "Seichem", "Violet Flame healing"],
+      first: "Reiki intro price, 60 min, £55 plus £5 with Melinda",
+      surcharge: "Add £5 for Reiki with Melinda, including the intro price.",
+      treatments: [
+        {
+          id: 137,
+          name: "Reiki, intro price",
+          min: 60,
+          price: "£55",
+          staff: ["melinda-besenyoi-katona"],
+          note: "First session only",
+          offer: true
+        },
+        { id: 138, name: "RASA Reiki, Seichem and Violet Flame healing", min: 60, price: "£70", staff: ["melinda-besenyoi-katona"] }
+      ]
+    },
+    {
+      id: "scar-therapy",
+      name: "Scar Therapy",
+      discipline: 20,
+      summary: "Non-invasive manual therapy for scars after surgery, injury or trauma, both new and old.",
+      visit: "It starts with a 60-minute assessment and a gentle introduction to scar massage. Follow-ups combine scar massage, light fascial and lymphatic work, therapy tools and self-care guidance.",
+      includes: ["Scar massage", "Fascial work", "Self-care guidance", "C-section recovery"],
+      first: "First assessment and treatment, 60 min, £90",
+      treatments: [
+        {
+          id: 154,
+          name: "First assessment and treatment",
+          min: 60,
+          price: "£90",
+          staff: ["melinda-besenyoi-katona"],
+          note: "Book this first"
+        },
+        { id: 155, name: "Follow-up", min: 60, price: "£80", staff: ["melinda-besenyoi-katona"] },
+        { id: 156, name: "Follow-up", min: 30, price: "£60", staff: ["melinda-besenyoi-katona"] },
+        {
+          id: 70,
+          name: "C-section scar recovery",
+          min: 60,
+          price: "£80",
+          staff: ["melinda-besenyoi-katona"],
+          note: "Follow-up sessions"
+        }
+      ]
+    },
+    {
+      id: "aesthetics",
+      name: "Aesthetics",
+      discipline: 13,
+      summary: "Skin-focused treatments with Sonia Jassal, an advanced aesthetics practitioner with a background in pharmacy. The aim is subtle, natural-looking results.",
+      includes: ["Facials", "Peels", "Microneedling", "Skin boosters", "Dermal filler"],
+      first: "Hydrodiamond Express facial, 60 min, £55",
+      after: "Not sure which treatment is right for you? Call us to book an aesthetics consultation.",
+      treatments: [
+        { id: 117, name: "Epiderma 40% glycolic peel", min: 60, price: "£55", staff: ["sonia-jassal"] },
+        {
+          id: 161,
+          name: "Herbal GREEN PEEL",
+          min: 60,
+          price: "£90",
+          staff: ["sonia-jassal"],
+          note: "Patch test needed first",
+          callToBook: true
+        },
+        { id: 130, name: "Microneedling", min: 40, price: "£99", staff: ["sonia-jassal"] },
+        { id: 179, name: "Liquid microneedling with Korean PDRN", min: 60, price: "£150", staff: ["sonia-jassal"], callToBook: true },
+        { id: 164, name: "RF skin tightening facial, intro price", min: 60, price: "£65", staff: ["sonia-jassal"], offer: true },
+        { id: 177, name: "RF skin tightening facial", min: 55, price: "£95", staff: ["sonia-jassal"], callToBook: true },
+        { id: 173, name: "Hydrodiamond Express facial", min: 60, price: "£55", staff: ["sonia-jassal"] },
+        { id: 165, name: "Hydrodiamond facial", min: 90, price: "£100", staff: ["sonia-jassal"] },
+        {
+          id: 115,
+          name: "Skin booster, face or neck",
+          min: 45,
+          price: "from £180",
+          staff: ["sonia-jassal"],
+          note: "Seventy Hyal or LumiPro £180, Profhilo £220"
+        },
+        {
+          id: 110,
+          name: "Vitaran polynucleotides",
+          min: 60,
+          price: "from £180",
+          staff: ["sonia-jassal"],
+          note: "Eyes £180, face £200, neck £200"
+        },
+        { id: 122, name: "Dermal filler, up to 1ml", min: 70, price: "£200", staff: ["sonia-jassal"], note: "One area per appointment" }
+      ]
     }
   ],
-
-  // Optional card at the end of the services grid. Set to null to hide.
   notSure: {
     title: "Not sure who to see?",
-    body: "Tell us what's going on and we'll point you to the right person. Free 15-minute phone consultation, no obligation.",
-    cta: "Book a free consult"
+    body: "Call us and we'll help you choose, or start with a free 20-minute osteopathy or physiotherapy assessment."
   },
-
+  offers: [
+    {
+      title: "Free 20-minute assessment",
+      price: "Free",
+      text: "Examination and advice only, with no treatment, for people new to our osteopaths or physiotherapist. A £20 fee applies if you do not attend.",
+      book: [{ label: "Osteopathy", discipline: 1, treatment: 7 }, { label: "Physiotherapy", discipline: 14, treatment: 81 }]
+    },
+    {
+      title: "Deep tissue or sports massage with Michael",
+      price: "£45",
+      text: "60 minutes.",
+      book: [{ label: "Book now", discipline: 2, treatment: 176 }]
+    },
+    {
+      title: "Introductory massage",
+      price: "£55",
+      text: "55 minutes. First session with that therapist.",
+      book: [{ label: "Book now", discipline: 2, treatment: 8 }]
+    },
+    {
+      title: "Introductory reflexology",
+      price: "£55",
+      text: "60 minutes, including a consultation. Add £5 with Melinda.",
+      book: [{ label: "Book now", discipline: 3, treatment: 77 }]
+    },
+    {
+      title: "Brazilian lymphatic drainage",
+      price: "£70",
+      usually: "£90",
+      text: "60 minutes. First session with that therapist. Add £5 with Melinda.",
+      book: [{ label: "Book now", discipline: 10, treatment: 47 }]
+    },
+    {
+      title: "Brazilian drainage with maderotherapy",
+      price: "£80",
+      usually: "£100",
+      text: "60 minutes, up to 3 areas. Add £5 with Melinda.",
+      book: [{ label: "Book now", discipline: 10, treatment: 149 }]
+    },
+    {
+      title: "Reiki",
+      price: "£55",
+      usually: "£70",
+      text: "60 minutes. First session. Add £5 with Melinda.",
+      book: [{ label: "Book now", discipline: 6, treatment: 137 }]
+    },
+    {
+      title: "RF skin tightening facial",
+      price: "£65",
+      usually: "£95",
+      text: "60 minutes with Sonia.",
+      book: [{ label: "Book now", discipline: 13, treatment: 164 }]
+    }
+  ],
+  offersNote: "Offers can change or end. The booking page shows what is available today.",
   clinicians: [
     {
-      id: "hannah-lowe",
-      name: "Hannah Lowe",
-      bookingName: "Hannah",
-      credentials: "PT, MScPT",
-      pronouns: "she/her",
-      discipline: "physiotherapy",
-      focus: ["Sports & running injuries", "Knee & shoulder rehab", "Return to sport"],
-      photo: { src: "", alt: "Portrait of Hannah Lowe, physiotherapist, smiling in the clinic's rehab space" },
+      id: "nadia-alibhai",
+      name: "Nadia Alibhai",
+      staffId: 2,
+      role: "Principal Osteopath, clinic owner",
+      credentials: "BSc (Hons) Ost. Med, DO, ND, GOsC",
+      services: ["osteopathy"],
+      photo: { src: "", alt: "Portrait of Nadia Alibhai" },
       bio: [
-        "Hannah helps active people get back to what they love, whether that's a first 5K, a weekend hockey league or simply walking the dog without knee pain.",
-        "Her sessions combine hands-on treatment with clear, progressive exercise, and she'll always explain the reasoning behind your plan. Before physiotherapy, Hannah competed in varsity track and still runs most mornings."
-      ],
-      education: ["MSc Physical Therapy, Placeholder University", "BSc Kinesiology"],
-      languages: ["English", "French"],
-      availability: "Mon, Wed, Thu · mornings & evenings",
-      acceptingNew: true,
-      virtual: false,
-      bookingUrl: ""   // optional: direct link to this clinician in your booking system
+        "Nadia owns Back 2 Well-Being and has more than fifteen years' experience as an osteopath, helping over a thousand people recover from discomfort and injury.",
+        "She draws on her knowledge of anatomy, nutrition and health to look for the cause of a problem as well as its symptoms. Her patients range from the very young to the elderly, and from teachers and construction workers to music producers."
+      ]
     },
     {
-      id: "daniel-reyes",
-      name: "Daniel Reyes",
-      bookingName: "Daniel",
-      credentials: "PT, MScPT, FCAMPT",
-      pronouns: "he/him",
-      discipline: "physiotherapy",
-      focus: ["Neck & low back pain", "Headaches & dizziness", "Manual therapy"],
-      photo: { src: "", alt: "Portrait of Daniel Reyes, physiotherapist, standing beside a treatment table" },
+      id: "anna-kwiecinska",
+      name: "Anna Kwiecinska",
+      staffId: 52,
+      role: "Osteopath and therapist",
+      credentials: "M.Ost, GOsC",
+      services: ["osteopathy", "massage", "reflexology", "lymphatic-drainage"],
+      photo: { src: "", alt: "Portrait of Anna Kwiecinska" },
       bio: [
-        "Daniel works with people whose pain has lingered longer than expected, especially in the neck and lower back. He's a Fellow of the Canadian Academy of Manipulative Physiotherapy.",
-        "He takes the time to understand how pain is affecting your work, sleep and mood, then builds a plan that combines manual therapy with simple, realistic exercise."
+        "Anna holds a Master of Osteopathy from the University College of Osteopathy and is continuing her training in paediatric osteopathy. Her treatment plans may combine craniosacral therapy, deep tissue massage and lymphatic drainage.",
+        "She also works as an Advanced Therapist at Corinthia Hotel London. Anna speaks English and Polish."
       ],
-      education: ["MSc Physical Therapy, Placeholder University", "Fellowship in Orthopaedic Manual Therapy (FCAMPT)"],
-      languages: ["English", "Spanish"],
-      availability: "Tue, Thu, Sat",
-      acceptingNew: true,
-      virtual: false,
-      bookingUrl: ""
+      languages: ["English", "Polish"]
     },
     {
-      id: "amara-osei",
-      name: "Amara Osei",
-      bookingName: "Amara",
-      credentials: "PT, MScPT",
-      pronouns: "she/her",
-      discipline: "physiotherapy",
-      focus: ["Pelvic health", "Pregnancy & postpartum", "Bladder & pelvic pain"],
-      photo: { src: "", alt: "Portrait of Amara Osei, pelvic health physiotherapist, seated in a private treatment room" },
+      id: "jula-needham",
+      name: "Jula Needham",
+      staffId: 50,
+      role: "Osteopath",
+      credentials: "M.Ost, GOsC",
+      services: ["osteopathy"],
+      photo: { src: "", alt: "Portrait of Jula Needham" },
       bio: [
-        "Amara provides pelvic health physiotherapy in a private, quiet room, at a pace that feels right for you. Nothing happens without a conversation first and your ongoing consent.",
-        "She supports people through pregnancy, after birth, and with bladder, bowel and pelvic pain concerns that are common but rarely talked about."
-      ],
-      education: ["MSc Physical Therapy, Placeholder University", "Advanced training in pelvic health physiotherapy"],
-      languages: ["English", "Twi"],
-      availability: "Mon, Tue, Fri",
-      acceptingNew: false,
-      virtual: false,
-      bookingUrl: ""
+        "Jula graduated from Swansea University with first-class honours. She has a special interest in sports injuries, headaches and stress-related concerns.",
+        "Her treatments include fascial release, soft tissue work, medical acupuncture and joint manipulation."
+      ]
     },
     {
-      id: "priya-nair",
-      name: "Dr. Priya Nair",
-      bookingName: "Dr. Nair",
-      credentials: "DC",
-      pronouns: "she/her",
-      discipline: "chiropractic",
-      focus: ["Low back pain & sciatica", "Desk-related neck pain", "Pregnancy care"],
-      photo: { src: "", alt: "Portrait of Dr. Priya Nair, chiropractor, in the clinic reception area" },
+      id: "dusan-panic",
+      name: "Dusan Panic",
+      staffId: 45,
+      role: "Osteopath and massage therapist",
+      credentials: "M.Ost, DO, ND",
+      services: ["osteopathy", "massage"],
+      photo: { src: "", alt: "Portrait of Dusan Panic" },
       bio: [
-        "Dr. Nair focuses on practical, gentle care for back and neck pain, with plenty of time to explain what she finds and why.",
-        "Her treatment blends adjustments (only if and when you're comfortable with them), soft-tissue work and changes you can make to your desk, sleep and daily routine."
-      ],
-      education: ["Doctor of Chiropractic, Placeholder Chiropractic College", "BSc Human Biology"],
-      languages: ["English", "Malayalam", "Hindi"],
-      availability: "Mon, Wed, Fri, Sat",
-      acceptingNew: true,
-      virtual: false,
-      bookingUrl: ""
+        "Dusan has over five years' experience with a wide range of musculoskeletal problems. He combines osteopathy with sports and deep tissue massage to relieve pain and restore mobility."
+      ]
     },
     {
-      id: "owen-clarke",
-      name: "Owen Clarke",
-      bookingName: "Owen",
-      credentials: "RMT",
-      pronouns: "he/him",
-      discipline: "massage",
-      focus: ["Deep tissue & sports massage", "Jaw (TMJ) tension", "Headaches"],
-      photo: { src: "", alt: "Portrait of Owen Clarke, registered massage therapist" },
+      id: "aditi-mathur",
+      name: "Dr Aditi Mathur",
+      staffId: 57,
+      role: "Senior Physiotherapist",
+      credentials: "Master's in Neurology",
+      services: ["physiotherapy", "massage"],
+      photo: { src: "", alt: "Portrait of Dr Aditi Mathur" },
       bio: [
-        "Owen's treatments are focused and clinical: he'll check in about pressure, explain what he's working on, and leave you with one or two things to do at home.",
-        "He works with runners, climbers and desk workers alike, and has a particular interest in jaw tension and headaches."
-      ],
-      education: ["Massage Therapy Diploma, Placeholder College", "Continuing education in TMJ assessment"],
-      languages: ["English"],
-      availability: "Tue, Wed, Thu evenings · Sat",
-      acceptingNew: true,
-      virtual: false,
-      bookingUrl: ""
+        "Aditi is a senior physiotherapist with ten years' clinical experience and a Master's in Neurology. She combines evidence-based practice with hands-on therapy for musculoskeletal pain.",
+        "Her massage appointments are sports and deep tissue only."
+      ]
     },
     {
-      id: "sofia-marchetti",
-      name: "Sofia Marchetti",
-      bookingName: "Sofia",
-      credentials: "RMT, MLD",
-      pronouns: "she/her",
-      discipline: "massage",
-      focus: ["Pregnancy massage", "Lymphatic drainage", "Chronic pain"],
-      photo: { src: "", alt: "Portrait of Sofia Marchetti, registered massage therapist" },
+      id: "melinda-besenyoi-katona",
+      name: "Melinda Besenyoi-Katona",
+      staffId: 36,
+      role: "Lead massage therapist",
+      credentials: "Level 3 ITEC (Reflexology, Massage), RESTORE scar therapy",
+      services: ["massage", "reflexology", "lymphatic-drainage", "reiki", "scar-therapy"],
+      photo: { src: "", alt: "Portrait of Melinda Besenyoi-Katona" },
       bio: [
-        "Sofia is known for calm, careful treatments and for making first-time massage patients feel at ease. She is certified in manual lymphatic drainage.",
-        "She supports clients through pregnancy, after surgery and with long-term conditions such as fibromyalgia, always adapting to how your body is feeling that day."
+        "Melinda is our lead massage therapist, reflexologist and scar therapy practitioner. She trained at the Richdales Institute and is a RESTORE scar therapy graduate.",
+        "She came to complementary therapy after working in education, administration and sales. Available Mondays, Wednesdays and Fridays."
       ],
-      education: ["Massage Therapy Diploma, Placeholder College", "Certification in Manual Lymphatic Drainage (MLD)"],
-      languages: ["English", "Italian"],
-      availability: "Mon, Thu, Fri",
-      acceptingNew: true,
-      virtual: false,
-      bookingUrl: ""
+      days: "Mondays, Wednesdays and Fridays"
     },
     {
-      id: "leah-tam",
-      name: "Dr. Leah Tam",
-      bookingName: "Dr. Tam",
-      credentials: "ND",
-      pronouns: "she/her",
-      discipline: "naturopathy",
-      focus: ["Digestive health", "Fatigue & sleep", "Hormonal health"],
-      photo: { src: "", alt: "Portrait of Dr. Leah Tam, naturopathic doctor, at her consultation desk" },
+      id: "michael-king",
+      name: "Michael King",
+      staffId: 58,
+      role: "Massage therapist",
+      credentials: "Bachelor's in Sports and Exercise Therapy",
+      services: ["massage"],
+      photo: { src: "", alt: "Portrait of Michael King" },
       bio: [
-        "Dr. Tam is a licensed naturopathic doctor who works alongside your family physician, not instead of them. She'll review your history and any recent lab work before suggesting changes.",
-        "Her approach is evidence-informed and practical, focused on food, sleep, stress and realistic routines you can keep up."
-      ],
-      education: ["Doctor of Naturopathy, Placeholder College of Naturopathic Medicine", "BSc Nutritional Sciences"],
-      languages: ["English", "Cantonese"],
-      availability: "Wed, Thu, Sat · virtual Tue",
-      acceptingNew: true,
-      virtual: true,
-      bookingUrl: ""
+        "Michael's degree in Sports and Exercise Therapy covered musculoskeletal assessment, injury rehabilitation and the biomechanics of movement. He tailors each massage to the person and gives practical aftercare advice."
+      ]
     },
     {
-      id: "marcus-bell",
-      name: "Marcus Bell",
-      bookingName: "Marcus",
-      credentials: "MA, RP",
-      pronouns: "he/him",
-      discipline: "psychotherapy",
-      focus: ["Anxiety & stress", "Living with chronic pain", "Burnout"],
-      photo: { src: "", alt: "Portrait of Marcus Bell, registered psychotherapist, in a softly lit counselling room" },
+      id: "valeria-ruggiero",
+      name: "Valeria Ruggiero",
+      staffId: 49,
+      role: "Massage therapist",
+      credentials: "",
+      services: ["massage", "lymphatic-drainage"],
+      photo: { src: "", alt: "Portrait of Valeria Ruggiero" },
       bio: [
-        "Marcus is a registered psychotherapist who works with adults navigating anxiety, burnout and the emotional weight of long-term pain or injury.",
-        "Sessions are relaxed and collaborative, drawing on CBT, ACT and mindfulness-based approaches. He works closely with our physical-care team when patients would like that."
-      ],
-      education: ["MA Counselling Psychology, Placeholder University", "Registered with the College of Registered Psychotherapists of Ontario"],
-      languages: ["English"],
-      availability: "Mon–Thu · in person & virtual",
-      acceptingNew: true,
-      virtual: true,
-      bookingUrl: ""
+        "Valeria is an Italian massage therapist offering Swedish, holistic and deep tissue massage for body and face. Her approach is intuitive, and gentle when needed.",
+        "Please tell her about any medical conditions before you book."
+      ]
+    },
+    {
+      id: "sonia-jassal",
+      name: "Sonia Jassal",
+      staffId: 39,
+      role: "Advanced aesthetics practitioner",
+      credentials: "",
+      services: ["aesthetics"],
+      photo: { src: "", alt: "Portrait of Sonia Jassal" },
+      bio: [
+        "Sonia brings a pharmacy background to advanced aesthetics. She specialises in skincare and regenerative treatments, with subtle results that support healthy-looking skin."
+      ]
     }
   ],
-
-  firstVisit: {
-    steps: [
-      { title: "Book online or by phone", time: "About 2 minutes", text: "Choose a clinician and a time that suits you. You don't need a doctor's referral to book any of our services." },
-      { title: "Fill in a short form", time: "Before your visit", text: "We'll email a secure intake form so your appointment time is spent on you. Arrive 5–10 minutes early to settle in." },
-      { title: "Talk, then assess", time: "First 20–30 minutes", text: "We start with a conversation about what's going on and what you want to get back to, then a gentle assessment. Nothing happens without your consent." },
-      { title: "Leave with a plan", time: "Before you go", text: "You'll know what we found, what we recommend, roughly how many visits it may take, and what you can do at home." }
-    ],
-    image: {
-      src: "",
-      alt: "The clinic's reception area with soft seating and natural light",
-      label: "Photo · Reception"
+  steps: [
+    {
+      title: "Choose a treatment",
+      text: "Choose Book beside any price to see the details, without leaving this website."
     },
-    faqTitle: "Common questions",
-    faqs: [
-      { q: "Do I need a doctor's referral?", a: "No. You can book any of our services directly. Some insurance plans ask for a referral before they'll reimburse certain services, so it's worth checking your plan." },
-      { q: "What should I wear?", a: "Comfortable clothes you can move in. Shorts are helpful for back, hip or leg concerns. For massage, you'll undress only to your comfort level and stay covered with a sheet." },
-      { q: "How long is the first appointment?", a: "Most first visits are 45–60 minutes, including time for questions. Your confirmation email shows the exact length." },
-      { q: "Can I bring someone with me?", a: "Yes. You're always welcome to bring a family member, friend, interpreter or support person into your appointment." },
-      { q: "What if I need to cancel?", a: "Please give us 24 hours' notice so we can offer the time to someone else. You can cancel or reschedule from your confirmation email." }
-    ]
-  },
-
-  insurance: {
-    // Confirm this list against the insurers you actually direct-bill.
-    // Add `logo: "images/insurer.svg"` to any provider to show a logo instead of text.
-    providers: [
-      { name: "Sun Life" },
-      { name: "Manulife" },
-      { name: "Canada Life" },
-      { name: "Green Shield" },
-      { name: "Blue Cross" },
-      { name: "Desjardins" },
-      { name: "Beneva" },
-      { name: "Equitable Life" },
-      { name: "iA Financial" },
-      { name: "Medavie" }
-    ],
-    alsoAccepted: ["WSIB claims", "Motor vehicle accident claims (HCAI)"],
-    checkTitle: "Not sure what you're covered for?",
-    checkText: "Send us your plan details before your first visit and we'll check your coverage for you.",
-    finePrint: "Coverage depends on your plan. Check your per-visit maximum and annual limit, and whether your plan needs a referral. You'll get a receipt for every visit."
-  },
-
-  testimonials: {
-    enabled: true,
-    // Leave `quote` empty to show a placeholder slot. Only publish real reviews
-    // with written consent, and check your regulatory college's advertising rules.
-    items: [
-      { quote: "", name: "", service: "Physiotherapy" },
-      { quote: "", name: "", service: "Massage Therapy" },
-      { quote: "", name: "", service: "Psychotherapy" }
-    ],
-    placeholderNote: "Before publishing reviews: several Ontario health regulatory colleges restrict or prohibit testimonials in advertising. Check your college's advertising standard, get written consent from each patient, and never edit a review's meaning."
-  },
-
-  hours: [
-    { day: "Monday",    open: "07:30", close: "20:00" },
-    { day: "Tuesday",   open: "07:30", close: "20:00" },
-    { day: "Wednesday", open: "09:00", close: "20:00" },
-    { day: "Thursday",  open: "07:30", close: "20:00" },
-    { day: "Friday",    open: "08:00", close: "17:00" },
-    { day: "Saturday",  open: "09:00", close: "14:00" },
-    { day: "Sunday",    closed: true }
+    { title: "Pick a person and time", text: "Choose who you'd like to see, then our booking page opens in a new tab with their live times." },
+    {
+      title: "Check before you come",
+      text: "Some treatments need a form, a patch test or a healing period first. The questions below explain."
+    },
+    { title: "Manage it online", text: "Sign in to your patient account on the booking page, or call us if you need help." }
   ],
-  hoursNote: "Closed on statutory holidays. Live availability is always on our booking page.",
-
-  location: {
-    // Paste a Google Maps "Embed a map" src URL here, e.g.
-    // "https://www.google.com/maps/embed?pb=..." (leave "" for the placeholder).
-    mapEmbedUrl: "",
-    directionsUrl: "", // leave "" to auto-build a Google Maps link from the address
-    parking: "Paid street parking on Queen St. E., plus a municipal lot two minutes' walk away on Placeholder Avenue.",
-    transit: "The 501 Queen streetcar stops right outside at Placeholder Ave. We're a 10-minute walk from Placeholder subway station.",
-    accessibilityTitle: "Accessibility",
-    accessibility: [
-      "Step-free entrance with an automatic door",
-      "Elevator to our second-floor suite",
-      "Accessible, gender-neutral washroom",
-      "Height-adjustable treatment tables",
-      "Service animals and support persons welcome"
-    ],
-    accessibilityNote: "Need something else to make your visit work? Tell us when you book or give us a call. We're happy to help.",
-    image: {
-      src: "",
-      alt: "The clinic's street entrance with a step-free automatic door",
-      label: "Photo · Entrance"
+  faqGroups: [
+    {
+      title: "Booking and assessments",
+      items: [
+        {
+          q: "What happens at a free assessment?",
+          a: "An examination and advice, with no treatment. It is only for people who have not yet had that service at the clinic. A £20 no-show fee applies."
+        },
+        {
+          q: "Can I choose any therapist?",
+          a: "Some practitioners treat female patients only. Please confirm your booking with the practitioner concerned."
+        },
+        { q: "Can a treatment be refused?", a: "Yes. Practitioners reserve the right to refuse treatment." }
+      ]
+    },
+    {
+      title: "Massage and cupping",
+      items: [
+        {
+          q: "Who should avoid Thai table massage?",
+          a: "Do not book it if any of these apply:",
+          list: [
+            "Unmedicated high blood pressure",
+            "Diabetes",
+            "Heart disease or cardiovascular issues",
+            "A history of blood clots or varicose veins",
+            "Osteoporosis, arthritis or joint replacements",
+            "Cancer",
+            "Early-stage MS or Parkinson's disease",
+            "You are menstruating or pregnant"
+          ]
+        },
+        { q: "Do I undress for Thai massage?", a: "No. You stay fully clothed and no oils are used." },
+        {
+          q: "Does cupping leave marks?",
+          a: "It can leave temporary circular marks or discolouration, usually painless, which fade within a few days. The clinic offers dry cupping only. No blood is drawn."
+        }
+      ]
+    },
+    {
+      title: "Reflexology and lymphatic drainage",
+      items: [
+        { q: "When can I have pregnancy reflexology?", a: "During the second and third trimesters, and after the birth." },
+        {
+          q: "What is the difference between the two lymphatic styles?",
+          a: "Manual is much slower and uses no oil. Brazilian is faster and uses lotion or oil."
+        }
+      ]
+    },
+    {
+      title: "Scar therapy",
+      items: [
+        {
+          q: "When can I start scar therapy?",
+          a: "At least eight weeks after your surgery or injury. After a C-section, you should also have had your GP postnatal check, your incision should be healed and the scab gone. Complete the intake form before your appointment. If the therapist cannot treat you hands-on for a medical reason, you pay for the assessment only, at the 30-minute scar therapy rate (currently £60)."
+        },
+        {
+          q: "I had a C-section. Which appointment do I book?",
+          a: "Book “First assessment and treatment” first, then “C-section scar recovery” for follow-ups."
+        }
+      ]
+    },
+    {
+      title: "Aesthetics",
+      items: [{ q: "Do I need a patch test?", a: "Yes, for the Herbal GREEN PEEL. Contact the clinic before booking." }]
+    },
+    {
+      title: "Gift cards",
+      items: [{ q: "How do gift cards work?", a: "Buy online up to £500. You need a B2W account to purchase. Each card has a unique code." }]
     }
+  ],
+  gift: {
+    title: "Give the gift of *well-being*.",
+    text: "Each card has its own code and can be used on all our services and products, up to £500 per card. You need a B2W account to purchase.",
+    cta: "Buy a gift card"
   },
-
+  location: { accessibilityNote: "If you need any adjustments for your visit, please let us know when you book." },
   footer: {
-    ctaTitle: "Ready when *you are*.",
-    ctaText: "Book online in about two minutes, or call us and we'll help you choose the right clinician.",
-    tagline: "Physiotherapy, chiropractic, massage therapy, naturopathic medicine and psychotherapy in Toronto.",
-    social: [
-      { label: "Instagram", url: "https://instagram.com/", icon: "instagram" },
-      { label: "Facebook",  url: "https://facebook.com/",  icon: "facebook" },
-      { label: "LinkedIn",  url: "https://linkedin.com/",  icon: "linkedin" }
-    ],
-    links: [
-      { label: "Privacy policy", url: "/privacy" },
-      { label: "Accessibility statement", url: "/accessibility" },
-      { label: "Cancellation policy", url: "/cancellation" }
-    ],
-    landAcknowledgement: "We work on the traditional territory of many nations, including the Mississaugas of the Credit, the Anishnabeg, the Chippewa, the Haudenosaunee and the Wendat peoples, now home to many diverse First Nations, Inuit and Métis peoples.",
-    crisisNote: "We are not an emergency service. If you are in crisis, call or text 9-8-8 any time. In an emergency, call 911."
+    ctaTitle: "Ready to *move better*?",
+    ctaText: "Book online for live appointment times, or call us and we'll help you choose the right treatment.",
+    tagline: "Osteopathy, physiotherapy, massage and complementary therapies on Northfield Avenue, Ealing, tailored to you."
   }
 };
 </script>
@@ -573,15 +850,6 @@ button { font: inherit; color: inherit; }
   font: 600 .75rem/1.2 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-2);
 }
 
-.status { display: inline-flex; align-items: center; gap: .55rem; font-size: .9rem; color: var(--ink-2); }
-.dot { position: relative; width: 8px; height: 8px; border-radius: 50%; background: var(--line-strong); flex: none; }
-.dot.is-ok { background: var(--ok); }
-.dot.is-wait { background: var(--clay); }
-.dot.is-live::after {
-  content: ""; position: absolute; inset: -5px; border-radius: 50%;
-  border: 1px solid var(--ok); animation: pulse 2.6s var(--ease) infinite;
-}
-@keyframes pulse { 0% { transform: scale(.5); opacity: .8; } 100% { transform: scale(1.5); opacity: 0; } }
 
 /* ==========================================================================
    Photo frames & placeholders
@@ -619,19 +887,20 @@ button { font: inherit; color: inherit; }
 .site-header.is-scrolled { border-bottom-color: var(--line); background: rgba(246, 242, 235, .94); }
 .header-inner { display: flex; align-items: center; gap: .75rem; height: var(--header-h); }
 .brand { display: flex; align-items: center; gap: .65rem; text-decoration: none; color: var(--green); margin-right: auto; min-width: 0; }
-.brand svg { width: 32px; height: 32px; flex: none; }
+.brand-mark { font: 400 1.6rem/1 var(--serif); letter-spacing: .02em; color: var(--green); padding-right: .7rem; border-right: 1px solid var(--line-strong); }
+.brand-mark i { font-style: normal; color: var(--clay-ink); }
 .brand-name { display: block; font-family: var(--serif); font-size: 1.35rem; line-height: 1; color: var(--ink); white-space: nowrap; }
 .brand-sub { display: none; margin-top: .3rem; font: 600 .625rem/1 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--ink-2); white-space: nowrap; }
 @media (min-width: 420px) { .brand-sub { display: block; } }
 
 .nav { display: none; }
-.nav ul { display: flex; gap: .25rem; list-style: none; margin: 0; padding: 0; }
+.nav ul { display: flex; gap: 0; list-style: none; margin: 0; padding: 0; }
 .nav a {
-  position: relative; display: inline-flex; align-items: center; min-height: 44px; padding: 0 .8rem;
+  position: relative; display: inline-flex; align-items: center; min-height: 44px; padding: 0 .7rem; white-space: nowrap;
   font-size: .9375rem; color: var(--ink-2); text-decoration: none; transition: color .25s var(--ease);
 }
 .nav a::after {
-  content: ""; position: absolute; left: .8rem; right: .8rem; bottom: 8px; height: 1px;
+  content: ""; position: absolute; left: .7rem; right: .7rem; bottom: 8px; height: 1px;
   background: var(--clay); transform: scaleX(0); transform-origin: left; transition: transform .4s var(--ease);
 }
 .nav a:hover, .nav a[aria-current="true"] { color: var(--ink); }
@@ -668,13 +937,18 @@ button { font: inherit; color: inherit; }
 .mobile-menu .menu-contact a { display: inline-flex; align-items: center; gap: .55rem; min-height: 44px; text-decoration: none; color: var(--ink); }
 
 @media (min-width: 640px) { .lbl-long { display: inline; } .lbl-short { display: none; } }
-@media (min-width: 1024px) {
+@media (min-width: 1140px) {
   .nav { display: block; }
   .menu-toggle, .mobile-menu { display: none !important; }
   .brand { margin-right: 0; }
   .nav { margin-inline: auto; }
 }
-@media (min-width: 1240px) { .header-phone { display: inline-flex; } }
+@media (min-width: 1300px) { .header-phone { display: inline-flex; } }
+
+@media (max-width: 479px) {
+  .site-header .brand-mark { padding-right: 0; border-right: 0; font-size: 1.8rem; }
+  .site-header .brand-name, .site-header .brand-sub { display: none; }
+}
 
 /* ==========================================================================
    Hero
@@ -798,7 +1072,7 @@ button { font: inherit; color: inherit; }
 @keyframes fadeUp { from { opacity: 0; transform: translateY(10px); } }
 
 .clin-card {
-  position: relative; height: 100%;
+  position: relative; height: 100%; align-content: start;
   display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 1rem; align-items: start;
   padding: .75rem; border-radius: var(--radius); background: var(--card); border: 1px solid var(--line);
   cursor: pointer; transition: box-shadow .45s var(--ease), border-color .45s var(--ease);
@@ -812,7 +1086,6 @@ button { font: inherit; color: inherit; }
 .clin-cred { font-size: .875rem; color: var(--ink-2); letter-spacing: .03em; margin-top: -.15rem; }
 .clin-card .tags { margin-top: .35rem; }
 .clin-card .tags li { font-size: .8125rem; padding: .28rem .65rem; }
-.clin-card .status { margin-top: .35rem; font-size: .85rem; }
 .clin-actions {
   grid-column: 1 / -1; display: flex; align-items: center; gap: 1rem;
   padding: .75rem .25rem 0; border-top: 1px solid var(--line);
@@ -827,7 +1100,6 @@ button { font: inherit; color: inherit; }
 
 @media (max-width: 400px) {
   .clin-card { grid-template-columns: 88px minmax(0, 1fr); }
-  .clin-card .tags li:nth-child(n+3) { display: none; }
 }
 @media (min-width: 640px) {
   .team-grid { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: clamp(1.5rem, 3vw, 2.5rem) clamp(1.25rem, 2.5vw, 2rem); }
@@ -857,11 +1129,9 @@ button { font: inherit; color: inherit; }
 .bio-content { padding: clamp(1.5rem, 5vw, 3.25rem); padding-bottom: calc(clamp(1.5rem, 5vw, 3.25rem) + env(safe-area-inset-bottom)); }
 .bio-name { font-size: clamp(2.1rem, 5vw, 2.9rem); margin-top: 1rem; }
 .bio-cred { margin-top: .4rem; color: var(--ink-2); letter-spacing: .03em; }
-.bio-content .status { margin-top: 1rem; }
 .bio-text { display: grid; gap: 1rem; margin-top: 1.5rem; font-size: 1.0625rem; }
 .bio-facts { display: grid; gap: 1.4rem; margin-top: 2rem; padding-top: 1.75rem; border-top: 1px solid var(--line); }
 .bio-facts dt { margin-bottom: .5rem; }
-.bio-facts ul.plain { list-style: none; margin: 0; padding: 0; display: grid; gap: .2rem; }
 .bio-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2.25rem; }
 .bio-actions .btn { flex: 1 1 200px; }
 .bio-close {
@@ -884,7 +1154,7 @@ button { font: inherit; color: inherit; }
 @keyframes dialogIn { from { opacity: 0; transform: translateY(14px) scale(.985); } }
 
 /* ==========================================================================
-   First visit
+   Before you book
    ========================================================================== */
 .steps { display: grid; list-style: none; margin: 0; padding: 0; }
 .steps li { position: relative; display: grid; grid-template-columns: 3.25rem minmax(0, 1fr); gap: .25rem 1rem; padding: 1.75rem 0; border-top: 1px solid var(--line-strong); }
@@ -893,7 +1163,6 @@ button { font: inherit; color: inherit; }
   background: var(--paper-2); border: 1px solid var(--clay);
 }
 .step-num { font: italic 300 2.6rem/1 var(--serif); color: var(--clay-ink); grid-row: span 3; }
-.step-time { font: 600 .75rem/1.2 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-2); }
 .steps h3 { font-size: 1.5rem; margin-top: .15rem; }
 .steps p { color: var(--ink-2); margin-top: .5rem; }
 @media (min-width: 960px) {
@@ -903,10 +1172,8 @@ button { font: inherit; color: inherit; }
 }
 
 .visit-extra { display: grid; gap: clamp(2.5rem, 6vw, 5rem); margin-top: clamp(3.5rem, 8vw, 6rem); align-items: start; }
-.visit-extra .frame { aspect-ratio: 4 / 3; border-radius: 24px; }
 @media (min-width: 960px) {
   .visit-extra { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
-  .visit-extra .frame { aspect-ratio: 4 / 5; }
 }
 .faq h3 { font-size: clamp(1.8rem, 3.5vw, 2.4rem); margin-bottom: 1.25rem; }
 .faq details { border-bottom: 1px solid var(--line-strong); }
@@ -927,63 +1194,71 @@ button { font: inherit; color: inherit; }
 .faq details[open] summary .pm::before, .faq details[open] summary .pm::after { background: var(--paper); }
 .faq details[open] summary .pm::after { transform: rotate(0); }
 .faq summary:hover .pm { border-color: var(--green); }
+.faq h3:not(:first-child) { margin-top: 2.75rem; }
+.faq .answer ul { margin: .5rem 0 0; padding-left: 1.2rem; }
 .faq .answer { padding: 0 2.5rem 1.5rem 0; color: var(--ink-2); }
 
 /* ==========================================================================
-   Insurance (dark band)
+   Offers (dark band)
    ========================================================================== */
 .band-green { background: var(--green); color: var(--paper); --focus: var(--clay-soft); }
 .band-green .eyebrow { color: var(--clay-soft); }
 .band-green .section-head h2 em { color: var(--clay-soft); }
 .band-green .lede { color: rgba(246, 242, 235, .84); }
-.providers-label { color: rgba(246, 242, 235, .78); }
-.providers { display: flex; flex-wrap: wrap; gap: .6rem; list-style: none; margin: 1rem 0 0; padding: 0; }
-.providers li {
-  display: inline-flex; align-items: center; min-height: 52px; padding: .6rem 1.3rem;
-  border: 1px solid rgba(246, 242, 235, .26); border-radius: 999px;
-  font-weight: 500; letter-spacing: .01em; transition: border-color .3s var(--ease), background-color .3s var(--ease);
-}
-.providers li:hover { border-color: rgba(246, 242, 235, .6); background: rgba(246, 242, 235, .05); }
-.providers img { height: 24px; width: auto; }
-.ins-bottom { display: grid; gap: 1.5rem; margin-top: clamp(2.5rem, 5vw, 3.5rem); padding-top: clamp(2rem, 4vw, 2.75rem); border-top: 1px solid rgba(246, 242, 235, .2); }
-.also { font-size: .9375rem; color: rgba(246, 242, 235, .84); }
-.also strong { color: var(--paper); font-weight: 600; }
 .fine { font-size: .875rem; color: rgba(246, 242, 235, .74); max-width: 44rem; }
-.check-card { display: grid; gap: .75rem; padding: 1.75rem; border-radius: var(--radius); background: rgba(246, 242, 235, .07); border: 1px solid rgba(246, 242, 235, .16); }
-.check-card h3 { font-size: 1.5rem; }
-.check-card p { color: rgba(246, 242, 235, .84); font-size: .975rem; }
-.check-card .btn { justify-self: start; margin-top: .5rem; }
-@media (min-width: 960px) {
-  .ins-bottom { grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: 4rem; align-items: start; }
-  .ins-bottom .left { display: grid; gap: 1.25rem; }
-}
-@media (max-width: 959px) { .ins-bottom .left { display: grid; gap: 1.25rem; } }
+
+.gift-card { display: grid; gap: 1rem; justify-items: start; padding: clamp(1.75rem, 4vw, 2.5rem); border-radius: 24px; background: #EBDACC; }
+.gift-card .ico { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: var(--card); color: var(--clay-ink); }
+.gift-card h3 { font-size: clamp(1.9rem, 3.5vw, 2.5rem); }
+.gift-card .btn { margin-top: .5rem; }
+@media (min-width: 960px) { .gift-card { position: sticky; top: calc(var(--header-h) + 24px); } }
+
+.offer-grid { display: grid; gap: 1rem; list-style: none; margin: 0; padding: 0; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); }
+.offer-grid > li { display: flex; }
+.offer { flex: 1; display: flex; flex-direction: column; gap: .6rem; padding: 1.6rem; border-radius: var(--radius); background: rgba(246, 242, 235, .07); border: 1px solid rgba(246, 242, 235, .16); }
+.offer-price { font: 300 2.9rem/1 var(--serif); color: var(--clay-soft); }
+.offer-price span { font: 400 .9rem/1 var(--sans); color: rgba(246, 242, 235, .84); }
+.offer h3 { font-size: 1.4rem; }
+.offer p:not(.offer-price) { font-size: .95rem; color: rgba(246, 242, 235, .84); }
+.offer-actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: auto; padding-top: .75rem; }
+#offers-note { margin-top: 1.5rem; }
+
+.service-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem 1.1rem; }
+.service-card .service-actions .link-arrow { margin: 0; align-self: center; }
 
 /* ==========================================================================
-   Testimonials
+   Prices
    ========================================================================== */
-.review-grid { display: grid; gap: 1.25rem; list-style: none; padding: 0; margin: 0; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
-.review-grid > li { display: flex; }
-.review {
-  flex: 1; display: flex; flex-direction: column; gap: 1.25rem;
-  padding: clamp(1.6rem, 3vw, 2.25rem); border-radius: var(--radius);
-  background: var(--card); border: 1px solid var(--line);
-}
-.review .qmark { font: italic 300 4rem/.6 var(--serif); color: var(--clay); height: 1.6rem; }
-.review blockquote { margin: 0; font: 400 1.35rem/1.4 var(--serif); }
-.review figcaption { margin-top: auto; font-size: .9rem; color: var(--ink-2); }
-.review figcaption strong { color: var(--ink); font-weight: 600; }
-.review.is-placeholder { background: transparent; border: 1.5px dashed var(--line-strong); }
-.review.is-placeholder blockquote { color: var(--ink-2); font-size: 1.2rem; }
-.ph-badge {
-  align-self: flex-start; padding: .45rem .75rem; border-radius: 999px;
-  background: #F2E2D7; color: #7A4026; font: 600 .6875rem/1 var(--sans); letter-spacing: .12em; text-transform: uppercase;
-}
-.editor-note {
-  display: flex; gap: .85rem; align-items: flex-start; margin-top: 1.5rem; padding: 1.1rem 1.25rem;
-  border-radius: 14px; background: var(--paper-2); font-size: .9rem; color: var(--ink-2); max-width: 52rem;
-}
-.editor-note .icon { color: var(--clay-ink); margin-top: .2rem; }
+.price-list { display: grid; gap: .9rem; }
+.price-group { border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); scroll-margin-top: calc(var(--header-h) + 16px); }
+.price-group summary { display: flex; align-items: center; gap: 1rem; min-height: 76px; padding: .75rem clamp(1.1rem, 3vw, 2rem); cursor: pointer; list-style: none; }
+.price-group summary::-webkit-details-marker { display: none; }
+.price-group h3 { font-size: clamp(1.4rem, 3vw, 1.8rem); margin-right: auto; }
+.price-group .count { font-size: .875rem; color: var(--ink-2); white-space: nowrap; }
+.pm { position: relative; width: 28px; height: 28px; flex: none; border: 1px solid var(--line-strong); border-radius: 50%; }
+.pm::before, .pm::after { content: ""; position: absolute; top: 50%; left: 50%; width: 10px; height: 1.5px; margin: -.75px 0 0 -5px; background: var(--green); transition: transform .35s var(--ease); }
+.pm::after { transform: rotate(90deg); }
+.price-group[open] .pm { background: var(--green); border-color: var(--green); }
+.price-group[open] .pm::before, .price-group[open] .pm::after { background: var(--paper); }
+.price-group[open] .pm::after { transform: none; }
+.price-body { padding: 0 clamp(1.1rem, 3vw, 2rem) 1.5rem; }
+.surcharge { padding: .7rem 1rem; border-radius: 12px; background: #F2E2D7; color: #6B3722; font-size: .9375rem; font-weight: 500; }
+.price-rows { list-style: none; margin: 0; padding: 0; }
+.price-rows li { display: grid; grid-template-columns: auto auto 1fr; align-items: center; gap: .35rem 1rem; padding: .85rem 0; border-bottom: 1px solid var(--line); }
+.price-rows li:last-child { border-bottom: 0; }
+.p-name { grid-column: 1 / -1; font-weight: 500; }
+.p-who { display: block; font-size: .875rem; font-weight: 400; color: var(--ink-2); }
+.offer-tag { display: inline-block; margin-left: .35rem; padding: .15rem .55rem; border-radius: 999px; background: #F2E2D7; color: #7A4026; font: 600 .75rem/1.3 var(--sans); }
+.p-min { color: var(--ink-2); white-space: nowrap; }
+.p-price { font-weight: 600; color: var(--green); white-space: nowrap; }
+.p-book { justify-self: end; display: inline-flex; align-items: center; justify-content: center; min-width: 68px; min-height: 40px; padding: 0 1rem; border: 1px solid var(--green); border-radius: 999px; font-size: .9rem; font-weight: 500; color: var(--green); text-decoration: none; transition: background-color .25s var(--ease), color .25s var(--ease); }
+.p-book:hover { background: var(--green); color: var(--paper); }
+.price-after { margin-top: .75rem; font-size: .9rem; color: var(--ink-2); }
+@media (min-width: 700px) { .price-rows li { grid-template-columns: minmax(0, 1fr) 70px 100px 84px; } .p-name { grid-column: auto; } }
+
+.times h3 { font-size: 1.6rem; }
+.times p { margin-top: .6rem; color: var(--ink-2); }
+.times .hero-actions { margin-top: 1.25rem; }
 
 /* ==========================================================================
    Location
@@ -1007,15 +1282,7 @@ button { font: inherit; color: inherit; }
 .map-pin .pin { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: var(--green); color: var(--paper); box-shadow: 0 12px 30px -10px rgba(35, 64, 58, .6); }
 .map-pin .pin .icon { width: 24px; height: 24px; }
 .map-pin .addr { padding: .6rem 1rem; border-radius: 12px; background: var(--paper); font-size: .9375rem; box-shadow: var(--shadow); }
-.map-pin .slot { font: 600 .6875rem/1 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--ink-2); }
-
-.getting-here { display: grid; gap: 1.5rem; margin-top: 2rem; }
-@media (min-width: 640px) { .getting-here { grid-template-columns: 1fr 1fr; } }
-.gh-item { display: grid; grid-template-columns: auto 1fr; gap: .25rem 1rem; }
-.gh-item .ico { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--sage); color: var(--green); grid-row: span 2; }
-.gh-item .ico .icon { width: 20px; height: 20px; }
-.gh-item h3 { font-size: 1.3rem; }
-.gh-item p { color: var(--ink-2); font-size: .975rem; }
+.map-note { font-size: .8125rem; color: var(--ink-2); }
 
 .visit-info { display: grid; gap: 2.25rem; }
 .visit-info address { font-style: normal; display: grid; gap: .35rem; }
@@ -1026,28 +1293,12 @@ button { font: inherit; color: inherit; }
 .contact-lines .icon { color: var(--clay-ink); }
 .visit-info .btn { justify-self: start; }
 
-.hours-block h3 { font-size: 1.6rem; display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: .5rem; }
-.hours { width: 100%; border-collapse: collapse; margin-top: 1rem; font-size: 1rem; }
-.hours th, .hours td { padding: .7rem 0; border-bottom: 1px solid var(--line); text-align: left; font-weight: 400; }
-.hours td { text-align: right; font-variant-numeric: tabular-nums; }
-.hours tr.is-today th, .hours tr.is-today td { font-weight: 600; color: var(--green); }
-.today-tag { display: inline-block; margin-left: .5rem; padding: .2rem .5rem; border-radius: 999px; background: var(--sage); font: 600 .6875rem/1.2 var(--sans); letter-spacing: .1em; text-transform: uppercase; vertical-align: .1em; }
-.hours-note { margin-top: .85rem; font-size: .875rem; color: var(--ink-2); }
-
-.access-card { padding: clamp(1.5rem, 3vw, 2rem); border-radius: var(--radius); background: var(--card); border: 1px solid var(--line); }
-.access-card h3 { display: flex; align-items: center; gap: .75rem; font-size: 1.6rem; }
-.access-card h3 .ico { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--green); color: var(--paper); flex: none; }
-.access-card h3 .ico .icon { width: 20px; height: 20px; }
-.access-card ul { list-style: none; margin: 1.25rem 0 0; padding: 0; display: grid; gap: .55rem; }
-.access-card li { display: flex; gap: .7rem; align-items: flex-start; }
-.access-card li .icon { color: var(--ok); margin-top: .25rem; width: 18px; height: 18px; }
-.access-card p { margin-top: 1.25rem; padding-top: 1.1rem; border-top: 1px solid var(--line); color: var(--ink-2); font-size: .95rem; }
 
 /* ==========================================================================
    Footer
    ========================================================================== */
 .site-footer { background: var(--green-900); color: rgba(246, 242, 235, .84); --focus: var(--clay-soft); font-size: .9375rem; padding-bottom: env(safe-area-inset-bottom); }
-.site-footer a { color: var(--paper); }
+.site-footer a:not(.btn) { color: var(--paper); }
 .footer-cta { display: grid; gap: 1.5rem; padding-block: clamp(4rem, 9vw, 6.5rem) clamp(3rem, 6vw, 4.5rem); border-bottom: 1px solid rgba(246, 242, 235, .14); }
 .footer-cta h2 { font-size: clamp(2.4rem, 6vw, 4.25rem); color: var(--paper); }
 .footer-cta h2 em { color: var(--clay-soft); }
@@ -1058,6 +1309,8 @@ button { font: inherit; color: inherit; }
 .footer-grid { display: grid; gap: 2.5rem; padding-block: clamp(3rem, 6vw, 4rem); grid-template-columns: 1fr; }
 @media (min-width: 640px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
 @media (min-width: 1024px) { .footer-grid { grid-template-columns: 1.4fr 1fr 1fr 1fr; } }
+.footer-brand .brand-mark { color: var(--paper); border-color: rgba(246, 242, 235, .3); }
+.footer-brand .brand-mark i { color: var(--clay-soft); }
 .footer-brand .brand { color: var(--clay-soft); }
 .footer-brand .brand-name { color: var(--paper); }
 .footer-brand .brand-sub { color: rgba(246, 242, 235, .72); display: block; }
@@ -1066,24 +1319,62 @@ button { font: inherit; color: inherit; }
 .footer-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .15rem; }
 .footer-list a { display: inline-flex; align-items: center; min-height: 40px; text-decoration: none; }
 .footer-list a:hover { text-decoration: underline; text-underline-offset: .3em; }
-.footer-hours { display: grid; grid-template-columns: auto 1fr; gap: .45rem 1.25rem; }
-.footer-hours dd { font-variant-numeric: tabular-nums; }
 .footer-addr { font-style: normal; line-height: 1.7; }
-.social { display: flex; gap: .5rem; margin-top: 1.5rem; list-style: none; padding: 0; }
-.social a {
-  display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%;
-  border: 1px solid rgba(246, 242, 235, .25); transition: border-color .3s var(--ease), background-color .3s var(--ease);
-}
-.social a:hover { border-color: var(--paper); background: rgba(246, 242, 235, .06); }
-.social .icon { width: 18px; height: 18px; }
-
 .footer-bottom { display: grid; gap: 1.25rem; padding-block: 2rem 2.5rem; border-top: 1px solid rgba(246, 242, 235, .14); font-size: .875rem; }
-.footer-bottom .row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem 2rem; align-items: center; }
-.legal-links { display: flex; flex-wrap: wrap; gap: 0 1.5rem; list-style: none; margin: 0; padding: 0; }
-.legal-links a { display: inline-flex; min-height: 40px; align-items: center; text-underline-offset: .3em; }
 .footer-small { color: rgba(246, 242, 235, .72); max-width: 60rem; }
-.crisis { display: flex; gap: .7rem; align-items: flex-start; color: rgba(246, 242, 235, .84); }
-.crisis .icon { color: var(--clay-soft); margin-top: .2rem; }
+
+/* Booking window */
+.bk-open { overflow: hidden; }
+.bk { --bk: var(--green); --bk-tint: var(--sage); --bk-accent: var(--clay-ink); padding: 0; border: 0; width: min(680px, calc(100% - 2rem)); max-width: none; max-height: min(780px, calc(100dvh - 3rem)); margin: auto; border-radius: 24px; background: var(--card); color: var(--ink); box-shadow: 0 40px 90px -20px rgba(0, 0, 0, .45); overflow: hidden; }
+.bk[open] { display: flex; }
+.bk::backdrop { background: rgba(20, 26, 32, .6); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); }
+.bk-body { flex: 1; min-width: 0; overflow-y: auto; overscroll-behavior: contain; padding: clamp(1.4rem, 5vw, 2.5rem); }
+.bk-close { position: absolute; top: .9rem; right: .9rem; z-index: 1; display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 50%; background: var(--card); color: var(--ink); cursor: pointer; }
+.bk-close:hover { border-color: var(--bk); }
+.bk-close svg { width: 20px; height: 20px; }
+.bk-head { padding-right: 3.25rem; margin-bottom: 1.25rem; }
+.bk-back { display: inline-flex; align-items: center; min-height: 44px; margin: -.6rem 0 .25rem; padding: 0; border: 0; background: none; font: 500 .9375rem/1 var(--sans); color: var(--bk); text-decoration: underline; text-underline-offset: .3em; cursor: pointer; }
+.bk-sub { font: 600 .75rem/1.3 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--bk-accent); margin-bottom: .4rem; }
+.bk h2 { font: 400 clamp(1.7rem, 5vw, 2.3rem)/1.12 var(--serif); }
+.bk h2:focus { outline: none; }
+.bk h3 { font: 400 1.3rem/1.2 var(--serif); margin: 1.6rem 0 .6rem; }
+.bk ul { list-style: none; margin: 0; padding: 0; }
+.bk-services { display: grid; gap: .6rem; }
+.bk-list { display: grid; gap: .5rem; }
+.bk-row { display: flex; justify-content: space-between; align-items: center; gap: 1rem; width: 100%; min-height: 56px; padding: .7rem 1rem; border: 1px solid var(--line); border-radius: 14px; background: transparent; font: 400 1rem/1.35 var(--sans); color: var(--ink); text-align: left; cursor: pointer; transition: border-color 160ms, background-color 160ms; }
+.bk-row:hover { border-color: var(--bk); background: var(--bk-tint); }
+.bk-row strong { display: block; font-weight: 500; }
+.bk-row small { color: var(--ink-2); font-size: .875rem; }
+.bk-price { font-weight: 600; color: var(--bk); white-space: nowrap; }
+.bk-arrow { width: 18px; height: 18px; flex: none; }
+.bk-people { display: flex; flex-wrap: wrap; gap: .5rem; }
+.bk-pill { min-height: 44px; padding: 0 1rem; border: 1px solid var(--line-strong); border-radius: 999px; background: transparent; font: 400 .9375rem/1 var(--sans); color: var(--ink); cursor: pointer; }
+.bk-pill:hover { border-color: var(--bk); background: var(--bk-tint); }
+.bk-facts { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin: 0; }
+.bk-facts div { padding: .9rem 1.1rem; border-radius: 14px; background: var(--bk-tint); }
+.bk-facts dt { font-size: .875rem; color: var(--ink-2); }
+.bk-facts dd { margin: .15rem 0 0; font: 400 1.6rem/1.2 var(--serif); color: var(--bk); }
+.bk-note { margin: .9rem 0; padding: .7rem 1rem; border-radius: 12px; background: #F2E2D7; color: #6B3722; font-size: .9375rem; }
+.bk-small { margin-top: .75rem; font-size: .875rem; color: var(--ink-2); }
+.bk-with { margin-top: 1.1rem; }
+.bk-who { margin: 1.25rem 0 0; padding: 0; border: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+.bk-who legend { padding: 0; margin-bottom: .6rem; font-weight: 500; }
+.bk-who label { position: relative; cursor: pointer; }
+.bk-who input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+.bk-who span { display: inline-flex; align-items: center; gap: .35rem; min-height: 44px; padding: 0 1.1rem; border: 1px solid var(--line-strong); border-radius: 999px; }
+.bk-who input:checked + span { background: var(--bk); border-color: var(--bk); color: #fff; }
+.bk-who input:focus-visible + span { outline: 3px solid var(--focus); outline-offset: 3px; }
+.bk-cta { display: flex; align-items: center; justify-content: center; gap: .6rem; min-height: 54px; margin-top: 1.5rem; border-radius: 999px; background: var(--bk); color: #fff; font-weight: 500; text-decoration: none; }
+.bk-cta:hover { background: var(--ink); }
+[aria-busy="true"] { cursor: progress; }
+@media (min-width: 560px) { .bk-services { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 559px) { .bk { width: 100%; margin: auto 0 0; max-height: 92dvh; border-radius: 24px 24px 0 0; } }
+@media (prefers-reduced-motion: no-preference) {
+  .bk[open] { animation: bk-in 320ms cubic-bezier(.16, 1, .3, 1); }
+  .bk[open]::backdrop { animation: bk-fade 240ms ease-out; }
+}
+@keyframes bk-in { from { opacity: 0; transform: translateY(24px) scale(.98); } }
+@keyframes bk-fade { from { opacity: 0; } }
 
 /* ==========================================================================
    Motion
@@ -1094,7 +1385,6 @@ button { font: inherit; color: inherit; }
   html { scroll-behavior: auto; }
   .js .reveal { opacity: 1; transform: none; transition: none; }
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
-  .dot.is-live::after { display: none; }
 }
 
 .noscript { padding: 1rem var(--gutter); background: var(--green); color: var(--paper); text-align: center; }
@@ -1108,27 +1398,25 @@ button { font: inherit; color: inherit; }
 
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
-<noscript><p class="noscript">This website needs JavaScript to show our services, team and hours. Please enable it, or contact the clinic by phone.</p></noscript>
+<noscript><p class="noscript">This website needs JavaScript to show our treatments, prices and team. You can still <a href="https://back2well-being.janeapp.co.uk">book online</a> or call <a href="tel:+442085670251">020 8567 0251</a>.</p></noscript>
 
 <header class="site-header" id="site-header">
   <div class="container header-inner">
     <a class="brand" href="#top" data-brand-link>
-      <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true" focusable="false">
-        <circle cx="16" cy="16" r="14.5"/><path d="M16 26V9M16 15.5l-5-4.5M16 19.5l5.5-5"/>
-      </svg>
+      <span class="brand-mark" aria-hidden="true">B<i>2</i>W</span>
       <span><span class="brand-name" data-brand-name></span><span class="brand-sub" data-brand-sub></span></span>
     </a>
 
     <nav class="nav" aria-label="Main">
       <ul>
-        <li><a href="#services">Services</a></li>
+        <li><a href="#services">Treatments</a></li>
+        <li><a href="#offers">Offers</a></li>
+        <li><a href="#prices">Prices</a></li>
         <li><a href="#team">Our team</a></li>
-        <li><a href="#first-visit">First visit</a></li>
-        <li><a href="#insurance">Insurance</a></li>
-        <li><a href="#location">Location &amp; hours</a></li>
+        <li><a href="#before-you-book">Before you book</a></li>
+        <li><a href="#location">Find us</a></li>
       </ul>
     </nav>
-
     <a class="header-phone" data-phone-link href="#"></a>
     <a class="btn btn-primary header-book" data-book href="#">
       <span class="lbl-short">Book now</span><span class="lbl-long">Book an appointment</span>
@@ -1141,11 +1429,12 @@ button { font: inherit; color: inherit; }
   <div class="mobile-menu" id="mobile-menu" hidden>
     <nav aria-label="Mobile">
       <ul>
-        <li><a href="#services">Services <span data-icon="arrow"></span></a></li>
+        <li><a href="#services">Treatments <span data-icon="arrow"></span></a></li>
+        <li><a href="#offers">Offers <span data-icon="arrow"></span></a></li>
+        <li><a href="#prices">Prices <span data-icon="arrow"></span></a></li>
         <li><a href="#team">Our team <span data-icon="arrow"></span></a></li>
-        <li><a href="#first-visit">First visit <span data-icon="arrow"></span></a></li>
-        <li><a href="#insurance">Insurance <span data-icon="arrow"></span></a></li>
-        <li><a href="#location">Location &amp; hours <span data-icon="arrow"></span></a></li>
+        <li><a href="#before-you-book">Before you book <span data-icon="arrow"></span></a></li>
+        <li><a href="#location">Find us <span data-icon="arrow"></span></a></li>
       </ul>
     </nav>
     <div class="menu-contact" id="menu-contact"></div>
@@ -1170,38 +1459,38 @@ button { font: inherit; color: inherit; }
     </div>
   </section>
 
-  <section class="section" id="team" aria-labelledby="team-title">
+  <section class="section band-green" id="offers" aria-labelledby="offers-title">
+    <div class="container">
+      <div class="section-head split" id="offers-head"></div>
+      <ul class="offer-grid" id="offer-grid" role="list"></ul>
+      <p class="fine" id="offers-note"></p>
+    </div>
+  </section>
+
+  <section class="section " id="prices" aria-labelledby="prices-title">
+    <div class="container">
+      <div class="section-head split" id="prices-head"></div>
+      <div class="price-list" id="price-list"></div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="team" aria-labelledby="team-title">
     <div class="container">
       <div class="section-head split" id="team-head"></div>
-      <ul class="filters" id="team-filters" aria-label="Filter clinicians by discipline"></ul>
+      <ul class="filters" id="team-filters" aria-label="Filter practitioners by service"></ul>
       <p class="sr-only" id="team-status" aria-live="polite"></p>
       <ul class="team-grid" id="team-grid" role="list"></ul>
     </div>
   </section>
 
-  <section class="section section-alt" id="first-visit" aria-labelledby="visit-title">
+  <section class="section " id="before-you-book" aria-labelledby="visit-title">
     <div class="container">
       <div class="section-head split" id="visit-head"></div>
       <ol class="steps" id="visit-steps"></ol>
       <div class="visit-extra">
-        <div class="reveal" id="visit-media"></div>
+        <div class="gift-card reveal" id="gift-cards"></div>
         <div class="faq reveal" id="visit-faq"></div>
       </div>
-    </div>
-  </section>
-
-  <section class="section band-green" id="insurance" aria-labelledby="insurance-title">
-    <div class="container">
-      <div class="section-head split" id="insurance-head"></div>
-      <div id="insurance-body"></div>
-    </div>
-  </section>
-
-  <section class="section" id="reviews" aria-labelledby="reviews-title">
-    <div class="container">
-      <div class="section-head" id="reviews-head"></div>
-      <ul class="review-grid" id="review-grid" role="list"></ul>
-      <div id="reviews-note"></div>
     </div>
   </section>
 
@@ -1211,7 +1500,6 @@ button { font: inherit; color: inherit; }
       <div class="location-grid">
         <div class="reveal">
           <div class="map-frame" id="map-slot"></div>
-          <div class="getting-here" id="getting-here"></div>
         </div>
         <div class="visit-info reveal" style="--d:120ms" id="visit-info"></div>
       </div>
@@ -1229,6 +1517,164 @@ button { font: inherit; color: inherit; }
 </dialog>
 
 <script>
+/* Booking window: Book links open a window inside the site to choose a treatment and a person.
+   "Choose a time" then opens that exact choice on Jane in a new tab, because Jane does not allow its pages to be embedded.
+   Without this script, or if the price list can't be read, every link simply goes to Jane. */
+window.b2wBooking = function (options) {
+  "use strict";
+  if (typeof HTMLDialogElement === "undefined" || !HTMLDialogElement.prototype.showModal) return;
+  var JANE = /^https:\/\/back2well-being\.janeapp\.co\.uk/;
+  var base = "https://back2well-being.janeapp.co.uk";
+  var data = null, pending = null, dialog, body, opener, history = [];
+  var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return "&#" + c.charCodeAt(0) + ";"; }); };
+  var first = function (name) { return name.replace(/^Dr\.?\s+/i, "").split(" ")[0]; };
+  var load = function () {
+    if (!pending) pending = Promise.resolve().then(options.load).then(function (d) {
+      if (!d || !d.services.length || !d.people.length) throw new Error("No price list");
+      return (data = d);
+    }).catch(function (e) { pending = null; throw e; });
+    return pending;
+  };
+  var service = function (id) { return data.services.filter(function (s) { return s.id === String(id); })[0]; };
+  var person = function (id) { return data.people.filter(function (p) { return p.id === String(id); })[0]; };
+  var byName = function (n) { return data.people.filter(function (p) { return first(p.name) === n; })[0]; };
+  /* "Add £5 for massage with Melinda or Anna." becomes 5 for those two people. */
+  var extra = function (s, who) {
+    var m = /Add £(\d+)/.exec(s.surcharge || "");
+    return m && who && new RegExp("\\b" + first(who.name) + "\\b").test(s.surcharge) ? +m[1] : 0;
+  };
+  var priceFor = function (s, t, who) {
+    var m = /^£(\d+)$/.exec(t.price);
+    return m ? "£" + (+m[1] + extra(s, who)) : t.price === "Free" ? "Free" : t.price.charAt(0).toUpperCase() + t.price.slice(1);
+  };
+  var arrow = '<svg class="bk-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+
+  var row = function (s, t, who) {
+    var only = !who && t.who.length === 1 ? byName(t.who[0]) : who;
+    return '<li><button type="button" class="bk-row" data-go="treatment" data-s="' + s.id + '" data-t="' + esc(t.key) + '"' + (who ? ' data-p="' + who.id + '"' : "") + '><span><strong>' + esc(t.name) + "</strong><small>" + esc(t.min) + (t.note ? " · " + esc(t.note) : "") + '</small></span><span class="bk-price">' + esc(priceFor(s, t, only)) + "</span></button></li>";
+  };
+  var views = {
+    home: function () {
+      return { title: "What would you like to book?", html:
+        '<ul class="bk-services">' + data.services.map(function (s) {
+          return '<li><button type="button" class="bk-row" data-go="service" data-s="' + s.id + '"><strong>' + esc(s.name) + "</strong>" + arrow + "</button></li>";
+        }).join("") + '</ul><h3>Or choose a person</h3><ul class="bk-people">' + data.people.map(function (p) {
+          return '<li><button type="button" class="bk-pill" data-go="person" data-p="' + p.id + '">' + esc(p.name) + "</button></li>";
+        }).join("") + "</ul>" };
+    },
+    service: function (v) {
+      var s = service(v.s);
+      return { title: s.name, html: (s.surcharge ? '<p class="bk-note">' + esc(s.surcharge) + "</p>" : "") + '<ul class="bk-list">' + s.treatments.map(function (t) { return row(s, t); }).join("") + "</ul>" };
+    },
+    person: function (v) {
+      var p = person(v.p), n = first(p.name);
+      return { title: "Book with " + n, sub: p.role, html: data.services.map(function (s) {
+        var list = s.treatments.filter(function (t) { return t.who.indexOf(n) > -1; });
+        return list.length ? "<h3>" + esc(s.name) + '</h3><ul class="bk-list">' + list.map(function (t) { return row(s, t, p); }).join("") + "</ul>" : "";
+      }).join("") };
+    },
+    treatment: function (v) {
+      var s = service(v.s), t = s.treatments.filter(function (x) { return x.key === v.t; })[0];
+      var people = t.who.map(byName).filter(Boolean), one = people.length === 1;
+      var chosen = one ? people[0] : person(v.p), add = extra(s, chosen);
+      var url = chosen ? base + "/#/staff_member/" + chosen.id + "/treatment/" + t.id : base + "/#/discipline/" + s.id + "/treatment/" + t.id;
+      var pick = one ? '<p class="bk-with">With <strong>' + esc(chosen.name) + "</strong>, " + esc(chosen.role) + "</p>"
+        : '<fieldset class="bk-who"><legend>Who would you like to see?</legend>' + [null].concat(people).map(function (p) {
+          var id = p ? p.id : "", plus = p ? extra(s, p) : 0;
+          return '<label><input type="radio" name="bk-who" value="' + id + '"' + ((chosen ? chosen.id : "") === id ? " checked" : "") + "><span>" + (p ? esc(first(p.name)) : "Anyone") + (plus ? " <small>+£" + plus + "</small>" : "") + "</span></label>";
+        }).join("") + "</fieldset>";
+      return { title: t.name, sub: s.name, html:
+        '<dl class="bk-facts"><div><dt>Length</dt><dd>' + esc(t.min) + "</dd></div><div><dt>Price</dt><dd>" + esc(priceFor(s, t, chosen)) + "</dd></div></dl>" +
+        (add ? '<p class="bk-small">Includes the £' + add + " added for appointments with " + esc(first(chosen.name)) + ".</p>" : "") +
+        (t.note ? '<p class="bk-note">' + esc(t.note) + "</p>" : "") + pick +
+        (t.price === "Free" ? '<p class="bk-small">Examination and advice only, with no treatment. A £20 fee applies if you do not attend.</p>' : "") +
+        '<a class="bk-cta" ' + (t.call ? 'href="' + esc(options.tel) + '">Call to book' : 'href="' + url + '" target="_blank" rel="noopener" data-bk-out>Choose a time' + arrow) + "</a>" +
+        '<p class="bk-small" role="status">' + (t.call ? "This treatment is booked by phone." : "Live times open on our secure booking page in a new tab. This page stays open.") + "</p>" };
+    }
+  };
+
+  var render = function (focus) {
+    var v = history[history.length - 1], out = views[v.go](v);
+    body.innerHTML = '<div class="bk-head">' + (history.length > 1 ? '<button type="button" class="bk-back" data-back>Back</button>' : "") +
+      (out.sub ? '<p class="bk-sub">' + esc(out.sub) + "</p>" : "") + '<h2 id="bk-title" tabindex="-1">' + esc(out.title) + "</h2></div>" + out.html;
+    body.scrollTop = 0;
+    if (focus !== false) body.querySelector("#bk-title").focus();
+  };
+  var build = function () {
+    dialog = document.createElement("dialog");
+    dialog.className = "bk"; dialog.setAttribute("aria-labelledby", "bk-title");
+    dialog.innerHTML = '<button type="button" class="bk-close" aria-label="Close booking window"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button><div class="bk-body"></div>';
+    document.body.appendChild(dialog);
+    body = dialog.querySelector(".bk-body");
+    dialog.addEventListener("click", function (e) {
+      if (e.target === dialog || e.target.closest(".bk-close")) return dialog.close();
+      if (e.target.closest("[data-back]")) { history.pop(); return render(); }
+      var b = e.target.closest("[data-go]");
+      if (b) { history.push({ go: b.dataset.go, s: b.dataset.s, t: b.dataset.t, p: b.dataset.p }); return render(); }
+      if (e.target.closest("[data-bk-out]")) body.querySelector('[role="status"]').textContent = "Your booking page has opened in a new tab. You can close this window.";
+    });
+    dialog.addEventListener("change", function (e) {
+      if (e.target.name !== "bk-who") return;
+      var value = e.target.value;
+      history[history.length - 1].p = value;
+      render(false);
+      body.querySelector('input[name="bk-who"][value="' + value + '"]').focus();
+    });
+    dialog.addEventListener("close", function () { document.documentElement.classList.remove("bk-open"); if (opener) opener.focus(); });
+  };
+
+  /* Which view a Jane link asks for. Null means it isn't a booking link (sign-in, gift cards, calendar). */
+  var target = function (href) {
+    var h = href.replace(JANE, "").replace(/^\//, ""), m;
+    if (!h) return { go: "home" };
+    if ((m = /^#\/discipline\/(\d+)\/treatment\/(\d+)$/.exec(h))) return { go: "treatment", s: m[1], id: m[2] };
+    if ((m = /^#\/discipline\/(\d+)$/.exec(h))) return { go: "service", s: m[1] };
+    if ((m = /^#\/staff_member\/(\d+)$/.exec(h))) return { go: "person", p: m[1] };
+    return null;
+  };
+  var known = function (v) {
+    if (v.s && !service(v.s) || v.p && !person(v.p)) return false;
+    if (v.go !== "treatment") return true;
+    var t = service(v.s).treatments.filter(function (x) { return x.id === v.id; })[0];
+    if (t) v.t = t.key;
+    return !!t;
+  };
+  var links = document.querySelectorAll('a[href^="' + base + '"]');
+  var hint = document.createElement("span");
+  hint.id = "bk-hint"; hint.hidden = true; hint.textContent = "Opens in a new tab"; document.body.appendChild(hint);
+  links.forEach(function (a) {
+    if (target(a.getAttribute("href"))) a.setAttribute("aria-haspopup", "dialog");
+    else { a.target = "_blank"; a.rel = "noopener"; a.setAttribute("aria-describedby", "bk-hint"); }
+  });
+  var bookLink = function (e) {
+    var a = e.target.closest && e.target.closest("a[href]");
+    return a && JANE.test(a.getAttribute("href")) && !a.closest(".bk") && target(a.getAttribute("href")) ? a : null;
+  };
+  /* Read the price list as soon as someone shows interest, so the window opens at once. */
+  ["pointerover", "focusin", "touchstart"].forEach(function (type) {
+    document.addEventListener(type, function (e) { if (!data && bookLink(e)) load().catch(function () {}); }, { passive: true });
+  });
+  document.addEventListener("click", function (e) {
+    var a = bookLink(e);
+    if (!a || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    var href = a.href, v = target(a.getAttribute("href"));
+    a.setAttribute("aria-busy", "true");
+    load().then(function () {
+      if (!known(v)) throw new Error("Not on the price list");
+      if (!dialog) build();
+      history = [v];
+      opener = a;
+      render(false);
+      document.documentElement.classList.add("bk-open");
+      if (!dialog.open) dialog.showModal();
+      body.querySelector("#bk-title").focus();
+    }).catch(function () { location.href = href; }).then(function () { a.removeAttribute("aria-busy"); });
+  });
+};
+</script>
+
+<script>
 (() => {
   "use strict";
   const C = window.CLINIC;
@@ -1241,7 +1687,7 @@ button { font: inherit; color: inherit; }
   const NUM = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen"];
   const numWord = (n) => NUM[n] || String(n);
   const TONES = ["#E6DED1", "#DCE4D9", "#EBDACC", "#DCE3E2"];
-  const DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
+
 
   const ICONS = {
     arrow: '<path d="M5 12h14M13 6l6 6-6 6"/>',
@@ -1251,27 +1697,24 @@ button { font: inherit; color: inherit; }
     pin: '<path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/>',
     clock: '<circle cx="12" cy="12" r="9.5"/><path d="M12 7v5l3 2"/>',
     calendar: '<rect x="3" y="4.5" width="18" height="17" rx="2"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/>',
-    shield: '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>',
-    access: '<circle cx="12" cy="4.5" r="1.6"/><path d="M6 8.5l6 1.2 6-1.2M12 9.7V14m0 0-3.5 7M12 14l3.5 7"/>',
-    car: '<path d="M5 17H3v-4.5L5 7h14l2 5.5V17h-2"/><path d="M3 12.5h18"/><circle cx="7.5" cy="17" r="2"/><circle cx="16.5" cy="17" r="2"/><path d="M9.5 17h5"/>',
-    transit: '<rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M9 21l1.5-4M15 21l-1.5-4"/><circle cx="9" cy="14" r=".6" fill="currentColor"/><circle cx="15" cy="14" r=".6" fill="currentColor"/>',
-    camera: '<path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.5"/>',
-    info: '<circle cx="12" cy="12" r="9.5"/><path d="M12 11v6M12 7.5v.01"/>',
-    heart: '<path d="M12 20s-7.5-4.6-9.3-9.2C1.6 7.8 3.6 4.5 7 4.5c2 0 3.5 1.1 5 3 1.5-1.9 3-3 5-3 3.4 0 5.4 3.3 4.3 6.3C19.5 15.4 12 20 12 20z"/>',
-    instagram: '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/>',
-    facebook: '<path d="M15 3.5h-2.2A3.8 3.8 0 0 0 9 7.3V10H6.5v3.5H9V21h3.5v-7.5h2.8l.7-3.5h-3.5V7.6c0-.6.4-1 1-1H15z"/>',
-    linkedin: '<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V17M8 7.5v.01M12 17v-3.8c0-1.6 1-2.7 2.3-2.7s2 1 2 2.6V17M12 10.5V17"/>'
+    user: '<circle cx="12" cy="8" r="4"/><path d="M4 21c.8-4.3 4-6.5 8-6.5s7.2 2.2 8 6.5"/>',
+    gift: '<rect x="3" y="8" width="18" height="13" rx="1.5"/><path d="M12 8v13M3 12.5h18M12 8C10.5 4 6.5 3.5 6.5 6c0 1.5 2 2 5.5 2zm0 0c1.5-4 5.5-4.5 5.5-2 0 1.5-2 2-5.5 2z"/>',
+    camera: '<path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.5"/>'
   };
   const icon = (name, cls = "") =>
     `<svg class="icon ${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${ICONS[name] || ""}</svg>`;
 
   const initials = (name) => name.replace(/^Dr\.?\s+/i, "").split(/\s+/).map((w) => w[0]).slice(0, 2).join("");
   const serviceById = (id) => C.services.find((s) => s.id === id);
-  const bookUrl = (c) => (c && c.bookingUrl) || C.bookingUrl;
-  const bookName = (c) => c.bookingName || c.name.replace(/^Dr\.?\s+/i, "").split(" ")[0];
+  const jane = (path = "") => C.booking.url + (path ? `/#/${path}` : "");
+  const bookTreatment = (s, t) => jane(`discipline/${s.discipline}/treatment/${t.id}`);
+  const bookWith = (c) => jane(`staff_member/${c.staffId}`);
+  const bookName = (c) => c.name.replace(/^Dr\.?\s+/i, "").split(" ")[0];
+  const shortName = (s) => s.short || s.name;
   const telHref = `tel:${C.phoneHref || C.phone.replace(/[^\d+]/g, "")}`;
-  const fullAddress = `${C.address.street}, ${C.address.city}, ${C.address.province} ${C.address.postal}`;
-  const directionsUrl = C.location.directionsUrl || `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(fullAddress)}`;
+  const fullAddress = `${C.address.street}, ${C.address.area}, ${C.address.city} ${C.address.postal}`;
+  const directionsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${C.name}, ${fullAddress}`)}`;
+  const mapUrl = `https://www.google.com/maps?q=${encodeURIComponent(fullAddress)}&output=embed`;
   C.clinicians.forEach((c, i) => { c._tone = TONES[i % TONES.length]; });
 
   /** Photo frame: shows the image if `src` is set, otherwise (or on error) a tidy placeholder. */
@@ -1295,78 +1738,18 @@ button { font: inherit; color: inherit; }
       ${copy.lede ? `<p class="lede reveal" style="--d:120ms">${esc(copy.lede)}</p>` : ""}`;
   }
 
-  /* ---------- hours ---------- */
-  const toMins = (t) => { const [h, m] = t.split(":").map(Number); return h * 60 + m; };
-  const fmtTime = (t) => {
-    const [h, m] = t.split(":").map(Number);
-    const ap = h >= 12 ? "pm" : "am";
-    const h12 = h % 12 || 12;
-    return m ? `${h12}:${String(m).padStart(2, "0")} ${ap}` : `${h12} ${ap}`;
-  };
-  const fmtRange = (h) => (h.closed ? "Closed" : `${fmtTime(h.open)} – ${fmtTime(h.close)}`);
-
-  function clinicNow() {
-    try {
-      const parts = new Intl.DateTimeFormat("en-CA", { timeZone: C.timezone, weekday: "long", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(new Date());
-      const get = (t) => parts.find((p) => p.type === t).value;
-      return { day: get("weekday"), mins: Number(get("hour")) * 60 + Number(get("minute")) };
-    } catch (e) {
-      const d = new Date();
-      return { day: DAYS[(d.getDay() + 6) % 7], mins: d.getHours() * 60 + d.getMinutes() };
-    }
-  }
-
-  function openStatus() {
-    const { day, mins } = clinicNow();
-    const idx = Math.max(0, C.hours.findIndex((h) => h.day === day));
-    const today = C.hours[idx];
-    if (!today.closed && mins >= toMins(today.open) && mins < toMins(today.close)) {
-      return { open: true, text: `Open now · until ${fmtTime(today.close)}` };
-    }
-    if (!today.closed && mins < toMins(today.open)) {
-      return { open: false, text: `Closed now · opens today at ${fmtTime(today.open)}` };
-    }
-    for (let i = 1; i <= C.hours.length; i++) {
-      const h = C.hours[(idx + i) % C.hours.length];
-      if (!h.closed) return { open: false, text: `Closed now · opens ${i === 1 ? "tomorrow" : h.day} at ${fmtTime(h.open)}` };
-    }
-    return { open: false, text: "Closed" };
-  }
-
-  function groupedHours() {
-    const out = [];
-    C.hours.forEach((h) => {
-      const val = fmtRange(h);
-      const last = out[out.length - 1];
-      if (last && last.val === val) last.end = h.day;
-      else out.push({ start: h.day, end: null, val });
-    });
-    return out.map((g) => ({
-      label: g.end ? `${g.start.slice(0, 3)}–${g.end.slice(0, 3)}` : g.start.slice(0, 3),
-      long: g.end ? `${g.start} to ${g.end}` : g.start,
-      val: g.val
-    }));
-  }
-
-  const statusHTML = (c) => c.acceptingNew
-    ? `<p class="status"><span class="dot is-ok" aria-hidden="true"></span>Accepting new patients${c.virtual ? " · in person &amp; virtual" : ""}</p>`
-    : `<p class="status"><span class="dot is-wait" aria-hidden="true"></span>Waitlist: join from the booking page</p>`;
-
   /* ---------- meta ---------- */
   function renderMeta() {
-    document.title = C.seo.title;
-    $('meta[name="description"]').setAttribute("content", C.seo.description);
     const ld = {
       "@context": "https://schema.org",
-      "@type": "MedicalClinic",
+      "@type": "MedicalBusiness",
       name: C.name,
       description: C.seo.description,
-      telephone: C.phone,
+      telephone: C.phoneHref,
       email: C.email,
-      url: location.href.split("#")[0],
-      address: { "@type": "PostalAddress", streetAddress: C.address.street, addressLocality: C.address.city, addressRegion: C.address.province, postalCode: C.address.postal, addressCountry: "CA" },
-      openingHoursSpecification: C.hours.filter((h) => !h.closed).map((h) => ({ "@type": "OpeningHoursSpecification", dayOfWeek: h.day, opens: h.open, closes: h.close })),
-      availableService: C.services.map((s) => ({ "@type": "MedicalTherapy", name: s.name }))
+      address: { "@type": "PostalAddress", streetAddress: C.address.street, addressLocality: C.address.city, postalCode: C.address.postal, addressCountry: "GB" },
+      availableService: C.services.map((s) => ({ "@type": "MedicalTherapy", name: s.name })),
+      potentialAction: { "@type": "ReserveAction", target: C.booking.url }
     };
     const s = document.createElement("script");
     s.type = "application/ld+json";
@@ -1385,43 +1768,38 @@ button { font: inherit; color: inherit; }
     $$("[data-icon]").forEach((el) => (el.outerHTML = icon(el.dataset.icon)));
     $("#menu-contact").innerHTML = `
       <a href="${telHref}">${icon("phone")}${esc(C.phone)}</a>
-      <a href="mailto:${esc(C.email)}">${icon("mail")}${esc(C.email)}</a>`;
+      <a href="mailto:${esc(C.email)}">${icon("mail")}${esc(C.email)}</a>
+      <a href="${esc(C.booking.signIn)}">${icon("user")}Patient sign in</a>
+      <a href="${esc(C.booking.giftCards)}">${icon("gift")}Buy a gift card</a>`;
   }
 
   /* ---------- hero ---------- */
   function renderHero() {
     const h = C.hero;
-    const st = openStatus();
     const peek = C.clinicians.slice(0, 5).map((c) => `<span class="avatar" style="--tone:${c._tone}">${c.photo.src ? `<img src="${esc(c.photo.src)}" alt="" loading="lazy" onerror="this.remove()">` : esc(initials(c.name))}</span>`).join("");
     $("#hero-copy").innerHTML = `
       <p class="eyebrow reveal">${esc(h.eyebrow)}</p>
       <h1 id="hero-title" class="reveal" style="--d:80ms">${rich(h.headline)}</h1>
       <div class="service-line-wrap reveal" style="--d:160ms">
         <ul class="service-line" aria-label="Services we offer">
-          ${C.services.map((s) => `<li><a href="#service-${esc(s.id)}">${esc(s.name)}</a></li>`).join("")}
+          ${C.services.map((s) => `<li><a href="#service-${esc(s.id)}">${esc(shortName(s))}</a></li>`).join("")}
         </ul>
       </div>
-      <p class="hero-intro reveal" style="--d:220ms">${esc(h.intro.replace("{count}", numWord(C.clinicians.length)))}</p>
+      <p class="hero-intro reveal" style="--d:220ms">${esc(h.intro)}</p>
       <div class="hero-actions reveal" style="--d:280ms">
-        <a class="btn btn-primary" data-book href="${esc(C.bookingUrl)}">${esc(h.primaryCta)} ${icon("arrow", "icon-arrow")}</a>
-        <a class="btn btn-secondary" href="#team">${esc(h.secondaryCta)}</a>
+        <a class="btn btn-primary" data-book href="${esc(C.booking.url)}">${esc(h.primaryCta)} ${icon("arrow", "icon-arrow")}</a>
+        <a class="btn btn-secondary" href="${telHref}">${icon("phone")} Call ${esc(C.phone)}</a>
       </div>
       <div class="hero-meta reveal" style="--d:340ms">
         <a class="team-peek" href="#team">
           <span class="avatars" aria-hidden="true">${peek}</span>
-          <span class="txt">${C.clinicians.length} clinicians, 5 disciplines</span>
+          <span class="txt">Meet our ${numWord(C.clinicians.length)} practitioners</span>
         </a>
-        <a class="status" href="#location" style="text-decoration:none;min-height:44px">
-          <span class="dot ${st.open ? "is-ok is-live" : ""}" aria-hidden="true"></span>
-          <span>${esc(st.text)}</span>
-        </a>
+        <a class="link-arrow" href="${esc(C.booking.availability)}">See live availability ${icon("arrow")}</a>
       </div>`;
-    // keep the discipline count honest
-    $(".team-peek .txt").textContent = `${C.clinicians.length} clinicians, ${numWord(C.services.length)} disciplines`;
-
     $("#hero-media").innerHTML = `<div class="reveal" style="--d:200ms">${photo({ ...h.image, eager: true })}</div>`;
     $("#hero-highlights").innerHTML = h.highlights.map((t, i) => {
-      const ic = ["shield", "clock", "access"][i] || "check";
+      const ic = ["check", "calendar", "pin"][i] || "check";
       return `<li class="reveal" style="--d:${i * 90}ms"><span class="ico">${icon(ic)}</span>${esc(t)}</li>`;
     }).join("");
   }
@@ -1430,26 +1808,22 @@ button { font: inherit; color: inherit; }
   function renderServices() {
     $("#services-head").innerHTML = sectionHead(C.sections.services, "services-title");
     const cards = C.services.map((s, i) => {
-      const n = C.clinicians.filter((c) => c.discipline === s.id).length;
-      const [sing, plural] = s.practitioner || ["clinician", "clinicians"];
-      const linkText = n === 0 ? "Ask us about availability" : n === 1 ? `Meet our ${sing}` : `See our ${numWord(n)} ${plural}`;
       return `
         <li class="reveal" style="--d:${(i % 3) * 90}ms">
           <article class="service-card" id="service-${esc(s.id)}" aria-labelledby="svc-${esc(s.id)}">
             <span class="service-num" aria-hidden="true">${String(i + 1).padStart(2, "0")}</span>
             <h3 id="svc-${esc(s.id)}">${esc(s.name)}</h3>
             <p class="summary">${esc(s.summary)}</p>
+            ${s.visit ? `<p class="summary">${esc(s.visit)}</p>` : ""}
             <div class="treats">
-              <p class="mini-label" id="treats-${esc(s.id)}">Often helps with</p>
-              <ul class="tags" aria-labelledby="treats-${esc(s.id)}">${s.treats.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>
+              <p class="mini-label" id="treats-${esc(s.id)}">May include</p>
+              <ul class="tags" aria-labelledby="treats-${esc(s.id)}">${s.includes.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>
             </div>
-            <dl class="service-meta">
-              <dt>Sessions</dt><dd>${esc(s.session)}</dd>
-              <dt>Coverage</dt><dd>${esc(s.coverage)}</dd>
-            </dl>
-            ${n === 0
-              ? `<a class="link-arrow" href="${telHref}">${linkText} ${icon("arrow")}</a>`
-              : `<a class="link-arrow" href="#team" data-filter="${esc(s.id)}">${linkText} ${icon("arrow")}</a>`}
+            <dl class="service-meta"><dt>First visit</dt><dd>${esc(s.first)}</dd></dl>
+            <div class="service-actions">
+              <a class="btn btn-primary btn-sm" href="${esc(jane(`discipline/${s.discipline}`))}">Book ${esc(shortName(s) === "Reiki" ? "Reiki" : shortName(s).toLowerCase())}</a>
+              <a class="link-arrow" href="#prices-${esc(s.id)}">${s.treatments.length} options and prices ${icon("arrow")}</a>
+            </div>
           </article>
         </li>`;
     });
@@ -1462,8 +1836,8 @@ button { font: inherit; color: inherit; }
             <h3 id="svc-notsure">${esc(C.notSure.title)}</h3>
             <p class="summary">${esc(C.notSure.body)}</p>
             <div class="cta-row">
-              <a class="btn btn-light btn-sm" data-book href="${esc(C.bookingUrl)}">${esc(C.notSure.cta)}</a>
-              <a class="btn btn-outline-light btn-sm" href="${telHref}">${icon("phone")} Call us</a>
+              <a class="btn btn-light btn-sm" href="${telHref}">${icon("phone")} Call ${esc(C.phone)}</a>
+              <a class="btn btn-outline-light btn-sm" href="#offers">Free assessments</a>
             </div>
           </article>
         </li>`);
@@ -1471,32 +1845,90 @@ button { font: inherit; color: inherit; }
     $("#service-grid").innerHTML = cards.join("");
   }
 
+  /* ---------- offers ---------- */
+  function renderOffers() {
+    $("#offers-head").innerHTML = sectionHead(C.sections.offers, "offers-title");
+    $("#offer-grid").innerHTML = C.offers.map((o, i) => `
+      <li class="reveal" style="--d:${(i % 4) * 80}ms">
+        <article class="offer">
+          <p class="offer-price">${esc(o.price)}${o.usually ? ` <span>usually ${esc(o.usually)}</span>` : ""}</p>
+          <h3>${esc(o.title)}</h3>
+          <p>${esc(o.text)}</p>
+          <div class="offer-actions">
+            ${o.book.map((b) => `<a class="btn btn-light btn-sm" href="${esc(jane(`discipline/${b.discipline}/treatment/${b.treatment}`))}">${o.book.length > 1 ? `Book ${esc(b.label.toLowerCase())}` : `Book now<span class="sr-only">: ${esc(o.title)}</span>`}</a>`).join("")}
+          </div>
+        </article>
+      </li>`).join("");
+    $("#offers-note").textContent = C.offersNote;
+  }
+
+  /* ---------- prices ---------- */
+  function renderPrices() {
+    $("#prices-head").innerHTML = sectionHead(C.sections.prices, "prices-title");
+    const names = (ids) => {
+      const n = ids.map((id) => bookName(C.clinicians.find((c) => c.id === id)));
+      return n.length < 2 ? n.join("") : `${n.slice(0, -1).join(", ")} or ${n[n.length - 1]}`;
+    };
+    $("#price-list").innerHTML = C.services.map((s, i) => `
+      <details class="price-group reveal" id="prices-${esc(s.id)}" ${i === 0 ? "open" : ""}>
+        <summary><h3>${esc(s.name)}</h3><span class="count">${s.treatments.length} options</span><span class="pm" aria-hidden="true"></span></summary>
+        <div class="price-body">
+          ${s.surcharge ? `<p class="surcharge">${esc(s.surcharge)}</p>` : ""}
+          <ul class="price-rows" role="list">
+            ${s.treatments.map((t) => `
+              <li>
+                <div class="p-name">${esc(t.name)}${t.offer ? ' <span class="offer-tag">Offer</span>' : ""}<span class="p-who">${t.note ? `${esc(t.note)}. ` : ""}With ${esc(names(t.staff))}</span></div>
+                <span class="p-min">${t.min} min</span>
+                <span class="p-price">${esc(t.price)}</span>
+                <a class="p-book" href="${esc(t.callToBook ? telHref : bookTreatment(s, t))}">${t.callToBook ? "Call" : "Book"}<span class="sr-only"> ${esc(t.name)}, ${t.min} minutes</span></a>
+              </li>`).join("")}
+          </ul>
+          ${s.after ? `<p class="price-after">${esc(s.after)}</p>` : ""}
+        </div>
+      </details>`).join("");
+  }
+
+  /** Links such as #prices-massage open that price list before scrolling to it. */
+  function initPrices() {
+    const openFromHash = () => {
+      const d = location.hash.startsWith("#prices-") && document.getElementById(location.hash.slice(1));
+      if (!d) return;
+      d.open = true;
+      d.classList.add("is-in");
+      d.scrollIntoView();
+    };
+    window.addEventListener("hashchange", openFromHash);
+    document.addEventListener("click", (e) => {
+      const a = e.target.closest('a[href^="#prices-"]');
+      if (a && a.getAttribute("href") === location.hash) openFromHash();
+    });
+    openFromHash();
+  }
+
   /* ---------- team ---------- */
   let activeFilter = "all";
 
   function renderTeam() {
     $("#team-head").innerHTML = sectionHead(C.sections.team, "team-title");
-    const used = C.services.filter((s) => C.clinicians.some((c) => c.discipline === s.id));
+    const used = C.services.filter((s) => C.clinicians.some((c) => c.services.includes(s.id)));
     const chip = (id, label, n) =>
       `<li><button type="button" class="chip" data-filter-chip="${esc(id)}" aria-pressed="${id === "all"}">${esc(label)} <span class="count">${n}</span></button></li>`;
     $("#team-filters").innerHTML = chip("all", "All", C.clinicians.length) +
-      used.map((s) => chip(s.id, s.name, C.clinicians.filter((c) => c.discipline === s.id).length)).join("");
+      used.map((s) => chip(s.id, shortName(s), C.clinicians.filter((c) => c.services.includes(s.id)).length)).join("");
 
     $("#team-grid").innerHTML = C.clinicians.map((c, i) => {
-      const s = serviceById(c.discipline);
       return `
-        <li class="reveal" style="--d:${(i % 4) * 80}ms" data-discipline="${esc(c.discipline)}">
+        <li class="reveal" style="--d:${(i % 4) * 80}ms" data-services="${esc(c.services.join(" "))}">
           <article class="clin-card" data-open-bio="${esc(c.id)}" aria-labelledby="clin-${esc(c.id)}">
             <div class="clin-photo">${photo({ src: c.photo.src, alt: c.photo.alt || `Portrait of ${c.name}`, initials: initials(c.name), tone: c._tone })}</div>
             <div class="clin-body">
-              <p class="clin-discipline">${esc(s ? s.name : "")}</p>
+              <p class="clin-discipline">${esc(c.role)}</p>
               <h3 class="clin-name" id="clin-${esc(c.id)}">${esc(c.name)}</h3>
-              <p class="clin-cred">${esc(c.credentials)}</p>
-              <ul class="tags" aria-label="Focus areas">${c.focus.slice(0, 3).map((f) => `<li>${esc(f)}</li>`).join("")}</ul>
-              ${statusHTML(c)}
+              ${c.credentials ? `<p class="clin-cred">${esc(c.credentials)}</p>` : ""}
+              <ul class="tags" aria-label="Services">${c.services.map((id) => `<li>${esc(shortName(serviceById(id)))}</li>`).join("")}</ul>
             </div>
             <div class="clin-actions">
-              <a class="btn btn-primary btn-sm" href="${esc(bookUrl(c))}" aria-label="Book with ${esc(c.name)}">Book with ${esc(bookName(c))}</a>
+              <a class="btn btn-primary btn-sm" href="${esc(bookWith(c))}" aria-label="Book with ${esc(c.name)}">Book with ${esc(bookName(c))}</a>
               <button type="button" class="bio-link" data-bio-btn="${esc(c.id)}" aria-haspopup="dialog" aria-label="Read ${esc(c.name)}'s full bio">Full bio</button>
             </div>
           </article>
@@ -1509,7 +1941,7 @@ button { font: inherit; color: inherit; }
     $$("[data-filter-chip]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.filterChip === id)));
     let shown = 0;
     $$("#team-grid > li").forEach((li) => {
-      const match = id === "all" || li.dataset.discipline === id;
+      const match = id === "all" || li.dataset.services.split(" ").includes(id);
       const wasHidden = li.hidden;
       li.hidden = !match;
       if (match) {
@@ -1518,8 +1950,7 @@ button { font: inherit; color: inherit; }
         if (wasHidden) { li.classList.remove("just-shown"); void li.offsetWidth; li.classList.add("just-shown"); }
       }
     });
-    const s = serviceById(id);
-    const noun = s && s.practitioner ? s.practitioner[shown === 1 ? 0 : 1] : (shown === 1 ? "clinician" : "clinicians");
+    const noun = shown === 1 ? "practitioner" : "practitioners";
     $("#team-status").textContent = `Showing ${shown} ${noun}.`;
   }
 
@@ -1528,24 +1959,20 @@ button { font: inherit; color: inherit; }
   let lastFocus = null;
 
   function bioHTML(c) {
-    const s = serviceById(c.discipline);
-    const list = (arr) => `<ul class="plain">${arr.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`;
     return `
       <div class="bio-photo">${photo({ src: c.photo.src, alt: c.photo.alt || `Portrait of ${c.name}`, initials: initials(c.name), tone: c._tone })}</div>
       <div class="bio-content">
-        <p class="eyebrow">${esc(s ? s.name : "")}</p>
+        <p class="eyebrow">${esc(c.role)}</p>
         <h2 class="bio-name" id="bio-title">${esc(c.name)}</h2>
-        <p class="bio-cred">${esc(c.credentials)}${c.pronouns ? ` · ${esc(c.pronouns)}` : ""}</p>
-        ${statusHTML(c)}
+        ${c.credentials ? `<p class="bio-cred">${esc(c.credentials)}</p>` : ""}
         <div class="bio-text">${c.bio.map((p) => `<p>${esc(p)}</p>`).join("")}</div>
         <dl class="bio-facts">
-          <div><dt class="mini-label">Focus areas</dt><dd><ul class="tags">${c.focus.map((f) => `<li>${esc(f)}</li>`).join("")}</ul></dd></div>
-          ${c.availability ? `<div><dt class="mini-label">Usually available</dt><dd>${esc(c.availability)}</dd></div>` : ""}
-          ${c.education && c.education.length ? `<div><dt class="mini-label">Education</dt><dd>${list(c.education)}</dd></div>` : ""}
+          <div><dt class="mini-label">Services</dt><dd><ul class="tags">${c.services.map((id) => `<li>${esc(shortName(serviceById(id)))}</li>`).join("")}</ul></dd></div>
+          ${c.days ? `<div><dt class="mini-label">Available</dt><dd>${esc(c.days)}</dd></div>` : ""}
           ${c.languages && c.languages.length ? `<div><dt class="mini-label">Languages</dt><dd>${esc(c.languages.join(", "))}</dd></div>` : ""}
         </dl>
         <div class="bio-actions">
-          <a class="btn btn-primary" href="${esc(bookUrl(c))}" aria-label="Book with ${esc(c.name)}">Book with ${esc(bookName(c))} ${icon("arrow", "icon-arrow")}</a>
+          <a class="btn btn-primary" href="${esc(bookWith(c))}" aria-label="Book with ${esc(c.name)}">Book with ${esc(bookName(c))} ${icon("arrow", "icon-arrow")}</a>
           <a class="btn btn-secondary" href="${telHref}">${icon("phone")} Call the clinic</a>
         </div>
       </div>`;
@@ -1584,81 +2011,27 @@ button { font: inherit; color: inherit; }
     }
   }
 
-  /* ---------- first visit ---------- */
+  /* ---------- before you book ---------- */
   function renderVisit() {
-    const v = C.firstVisit;
     $("#visit-head").innerHTML = sectionHead(C.sections.visit, "visit-title");
-    $("#visit-steps").innerHTML = v.steps.map((s, i) => `
+    $("#visit-steps").innerHTML = C.steps.map((s, i) => `
       <li class="reveal" style="--d:${i * 110}ms">
         <span class="step-num" aria-hidden="true">${i + 1}</span>
-        <p class="step-time">${esc(s.time)}</p>
         <h3><span class="sr-only">Step ${i + 1}: </span>${esc(s.title)}</h3>
         <p>${esc(s.text)}</p>
       </li>`).join("");
-    $("#visit-media").innerHTML = photo(v.image);
-    $("#visit-faq").innerHTML = `
-      <h3>${esc(v.faqTitle)}</h3>
-      ${v.faqs.map((f) => `
+    $("#gift-cards").innerHTML = `
+      <span class="ico">${icon("gift")}</span>
+      <h3>${rich(C.gift.title)}</h3>
+      <p>${esc(C.gift.text)}</p>
+      <a class="btn btn-primary" href="${esc(C.booking.giftCards)}">${esc(C.gift.cta)} ${icon("arrow", "icon-arrow")}</a>`;
+    $("#visit-faq").innerHTML = C.faqGroups.map((g) => `
+      <h3>${esc(g.title)}</h3>
+      ${g.items.map((f) => `
         <details>
           <summary>${esc(f.q)}<span class="pm" aria-hidden="true"></span></summary>
-          <p class="answer">${esc(f.a)}</p>
-        </details>`).join("")}`;
-  }
-
-  /* ---------- insurance ---------- */
-  function renderInsurance() {
-    const ins = C.insurance;
-    $("#insurance-head").innerHTML = sectionHead(C.sections.insurance, "insurance-title");
-    $("#insurance-body").innerHTML = `
-      <p class="mini-label providers-label reveal" id="providers-label">Direct billing to</p>
-      <ul class="providers reveal" style="--d:80ms" aria-labelledby="providers-label">
-        ${ins.providers.map((p) => `<li>${p.logo ? `<img src="${esc(p.logo)}" alt="${esc(p.name)}">` : esc(p.name)}</li>`).join("")}
-      </ul>
-      <div class="ins-bottom reveal" style="--d:140ms">
-        <div class="left">
-          ${ins.alsoAccepted && ins.alsoAccepted.length ? `<p class="also"><strong>We also accept:</strong> ${esc(ins.alsoAccepted.join(" · "))}</p>` : ""}
-          <p class="fine">${esc(ins.finePrint)}</p>
-        </div>
-        <div class="check-card">
-          <h3>${esc(ins.checkTitle)}</h3>
-          <p>${esc(ins.checkText)}</p>
-          <a class="btn btn-light btn-sm" href="${telHref}">${icon("phone")} ${esc(C.phone)}</a>
-        </div>
-      </div>`;
-  }
-
-  /* ---------- testimonials ---------- */
-  function renderReviews() {
-    const t = C.testimonials;
-    if (!t || !t.enabled) {
-      $("#reviews").remove();
-      return;
-    }
-    $("#reviews-head").innerHTML = sectionHead(C.sections.reviews, "reviews-title");
-    let anyPlaceholder = false;
-    $("#review-grid").innerHTML = t.items.map((r, i) => {
-      if (r.quote) {
-        return `
-          <li class="reveal" style="--d:${i * 90}ms">
-            <figure class="review">
-              <span class="qmark" aria-hidden="true">&ldquo;</span>
-              <blockquote><p>${esc(r.quote)}</p></blockquote>
-              <figcaption><strong>${esc(r.name)}</strong>${r.service ? ` · ${esc(r.service)}` : ""}</figcaption>
-            </figure>
-          </li>`;
-      }
-      anyPlaceholder = true;
-      return `
-        <li class="reveal" style="--d:${i * 90}ms">
-          <figure class="review is-placeholder" aria-label="Placeholder for a patient review">
-            <span class="ph-badge">Placeholder review</span>
-            <blockquote><p>A short patient review goes here, ideally 30–50 words, in the patient's own words, published only with their written consent.</p></blockquote>
-            <figcaption><strong>First name, last initial</strong>${r.service ? ` · ${esc(r.service)}` : ""}</figcaption>
-          </figure>
-        </li>`;
-    }).join("");
-    $("#reviews-note").innerHTML = anyPlaceholder && t.placeholderNote
-      ? `<p class="editor-note reveal">${icon("info")}<span>${esc(t.placeholderNote)}</span></p>` : "";
+          <div class="answer"><p>${esc(f.a)}</p>${f.list ? `<ul>${f.list.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}</div>
+        </details>`).join("")}`).join("");
   }
 
   /* ---------- location ---------- */
@@ -1666,54 +2039,39 @@ button { font: inherit; color: inherit; }
     const L = C.location;
     $("#location-head").innerHTML = sectionHead(C.sections.location, "location-title");
 
-    $("#map-slot").innerHTML = L.mapEmbedUrl
-      ? `<iframe src="${esc(L.mapEmbedUrl)}" title="Map showing ${esc(C.name)} at ${esc(fullAddress)}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>`
-      : `<div class="map-ph">
-           <div class="map-pin">
-             <span class="pin">${icon("pin")}</span>
-             <span class="addr">${esc(C.address.street)}</span>
-             <span class="slot" aria-hidden="true">Map embed slot</span>
-           </div>
-         </div>`;
+    $("#map-slot").innerHTML = `
+      <div class="map-ph">
+        <div class="map-pin">
+          <span class="pin">${icon("pin")}</span>
+          <span class="addr">${esc(C.address.street)}, ${esc(C.address.postal)}</span>
+          <button type="button" class="btn btn-primary btn-sm" id="map-load">Show map</button>
+          <span class="map-note">Loads Google Maps, which may set cookies.</span>
+        </div>
+      </div>`;
+    $("#map-load").addEventListener("click", () => {
+      $("#map-slot").innerHTML = `<iframe src="${esc(mapUrl)}" title="Map showing ${esc(C.name)} at ${esc(fullAddress)}" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>`;
+      $("#map-slot iframe").focus();
+    });
 
-    $("#getting-here").innerHTML = `
-      <div class="gh-item"><span class="ico">${icon("car")}</span><h3>Parking</h3><p>${esc(L.parking)}</p></div>
-      <div class="gh-item"><span class="ico">${icon("transit")}</span><h3>Transit</h3><p>${esc(L.transit)}</p></div>`;
-
-    const { day } = clinicNow();
-    const st = openStatus();
     $("#visit-info").innerHTML = `
       <div>
         <address>
           <span class="street">${esc(C.address.street)}</span>
-          <span>${esc(C.address.city)}, ${esc(C.address.province)} ${esc(C.address.postal)}</span>
+          <span>${esc(C.address.area)}, ${esc(C.address.city)} ${esc(C.address.postal)}</span>
           <span class="contact-lines">
             <a href="${telHref}">${icon("phone")}${esc(C.phone)}</a>
             <a href="mailto:${esc(C.email)}">${icon("mail")}${esc(C.email)}</a>
+            <a href="${esc(directionsUrl)}">${icon("pin")}Get directions</a>
           </span>
         </address>
-        <a class="btn btn-secondary btn-sm" style="margin-top:1rem" href="${esc(directionsUrl)}" target="_blank" rel="noopener">Get directions ${icon("arrow", "icon-arrow")}<span class="sr-only"> (opens in a new tab)</span></a>
       </div>
-
-      <div class="hours-block">
-        <h3>Hours <span class="status"><span class="dot ${st.open ? "is-ok is-live" : ""}" aria-hidden="true"></span>${esc(st.text)}</span></h3>
-        <table class="hours">
-          <caption class="sr-only">Clinic opening hours</caption>
-          <tbody>
-            ${C.hours.map((h) => `
-              <tr class="${h.day === day ? "is-today" : ""}">
-                <th scope="row">${esc(h.day)}${h.day === day ? '<span class="today-tag">Today</span>' : ""}</th>
-                <td>${esc(fmtRange(h))}</td>
-              </tr>`).join("")}
-          </tbody>
-        </table>
-        ${C.hoursNote ? `<p class="hours-note">${esc(C.hoursNote)}</p>` : ""}
-      </div>
-
-      <div class="access-card">
-        <h3><span class="ico">${icon("access")}</span>${esc(L.accessibilityTitle)}</h3>
-        <ul>${L.accessibility.map((a) => `<li>${icon("check")}<span>${esc(a)}</span></li>`).join("")}</ul>
-        ${L.accessibilityNote ? `<p>${esc(L.accessibilityNote)}</p>` : ""}
+      <div class="times">
+        <h3>Appointment times</h3>
+        <p>Our booking page shows live times for every practitioner. ${esc(L.accessibilityNote)}</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="${esc(C.booking.availability)}">See live availability ${icon("arrow", "icon-arrow")}</a>
+          <a class="btn btn-secondary" href="${esc(C.booking.signIn)}">${icon("user")} Patient sign in</a>
+        </div>
       </div>`;
   }
 
@@ -1727,7 +2085,7 @@ button { font: inherit; color: inherit; }
           <h2 class="reveal">${rich(F.ctaTitle)}</h2>
           <p class="reveal" style="--d:80ms">${esc(F.ctaText)}</p>
           <div class="actions reveal" style="--d:140ms">
-            <a class="btn btn-light" data-book href="${esc(C.bookingUrl)}">${esc(C.hero.primaryCta)} ${icon("arrow", "icon-arrow")}</a>
+            <a class="btn btn-light" data-book href="${esc(C.booking.url)}">${esc(C.hero.primaryCta)} ${icon("arrow", "icon-arrow")}</a>
             <a class="btn btn-outline-light" href="${telHref}">${icon("phone")} ${esc(C.phone)}</a>
           </div>
         </div>
@@ -1735,13 +2093,10 @@ button { font: inherit; color: inherit; }
         <div class="footer-grid">
           <div class="footer-brand">
             <a class="brand" href="#top" aria-label="${esc(C.name)}: back to top">
-              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="16" cy="16" r="14.5"/><path d="M16 26V9M16 15.5l-5-4.5M16 19.5l5.5-5"/></svg>
+              <span class="brand-mark" aria-hidden="true">B<i>2</i>W</span>
               <span><span class="brand-name">${esc(C.name)}</span><span class="brand-sub">${esc(C.descriptor)}</span></span>
             </a>
             <p>${esc(F.tagline)}</p>
-            <ul class="social" aria-label="Social media">
-              ${F.social.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${icon(s.icon)}<span class="sr-only">${esc(s.label)} (opens in a new tab)</span></a></li>`).join("")}
-            </ul>
           </div>
 
           <div>
@@ -1749,41 +2104,35 @@ button { font: inherit; color: inherit; }
             <ul class="footer-list">
               <li><a href="${telHref}">${esc(C.phone)}</a></li>
               <li><a href="mailto:${esc(C.email)}">${esc(C.email)}</a></li>
-              <li><a data-book href="${esc(C.bookingUrl)}">Book online</a></li>
+              <li><a href="${esc(directionsUrl)}">Get directions</a></li>
             </ul>
           </div>
 
           <div>
-            <h2 class="footer-h">Hours</h2>
-            <dl class="footer-hours">
-              ${groupedHours().map((g) => `<dt><abbr title="${esc(g.long)}" style="text-decoration:none">${esc(g.label)}</abbr></dt><dd>${esc(g.val)}</dd>`).join("")}
-            </dl>
+            <h2 class="footer-h">Appointments</h2>
+            <ul class="footer-list">
+              <li><a href="${esc(C.booking.url)}">Book online</a></li>
+              <li><a href="${esc(C.booking.availability)}">Availability by month</a></li>
+              <li><a href="${esc(C.booking.signIn)}">Patient sign in</a></li>
+              <li><a href="${esc(C.booking.giftCards)}">Gift cards</a></li>
+            </ul>
           </div>
 
           <div>
             <h2 class="footer-h">Visit</h2>
-            <address class="footer-addr">${esc(C.address.street)}<br>${esc(C.address.city)}, ${esc(C.address.province)} ${esc(C.address.postal)}</address>
-            <ul class="footer-list" style="margin-top:.5rem">
-              <li><a href="${esc(directionsUrl)}" target="_blank" rel="noopener">Get directions<span class="sr-only"> (opens in a new tab)</span></a></li>
-              <li><a href="#location">Parking, transit &amp; accessibility</a></li>
-            </ul>
+            <address class="footer-addr">${esc(C.address.street)}<br>${esc(C.address.area)}, ${esc(C.address.city)}<br>${esc(C.address.postal)}</address>
           </div>
         </div>
 
         <div class="footer-bottom">
-          <p class="crisis">${icon("heart")}<span>${esc(F.crisisNote)}</span></p>
-          ${F.landAcknowledgement ? `<p class="footer-small">${esc(F.landAcknowledgement)}</p>` : ""}
-          <div class="row">
-            <p class="footer-small">&copy; ${year} ${esc(C.name)}. All rights reserved.</p>
-            <ul class="legal-links">${F.links.map((l) => `<li><a href="${esc(l.url)}">${esc(l.label)}</a></li>`).join("")}</ul>
-          </div>
+          <p class="footer-small">&copy; ${year} ${esc(C.name)}</p>
         </div>
       </div>`;
   }
 
   /* ---------- behaviour ---------- */
   function initBooking() {
-    $$("a[data-book]").forEach((a) => (a.href = C.bookingUrl));
+    $$("a[data-book]").forEach((a) => (a.href = C.booking.url));
   }
 
   function initHeader() {
@@ -1809,7 +2158,7 @@ button { font: inherit; color: inherit; }
     document.addEventListener("click", (e) => {
       if (!menu.hidden && !header.contains(e.target)) setMenu(false);
     });
-    window.matchMedia("(min-width: 1024px)").addEventListener("change", (mq) => { if (mq.matches) setMenu(false); });
+    window.matchMedia("(min-width: 1140px)").addEventListener("change", (mq) => { if (mq.matches) setMenu(false); });
 
     // Highlight the nav item for the section in view
     const links = $$(".nav a");
@@ -1822,7 +2171,7 @@ button { font: inherit; color: inherit; }
           if (active) active.setAttribute("aria-current", "true");
         });
       }, { rootMargin: "-45% 0px -50% 0px" });
-      ["top", "services", "team", "first-visit", "insurance", "reviews", "location"].forEach((id) => {
+      ["top", "services", "offers", "prices", "team", "before-you-book", "location"].forEach((id) => {
         const el = document.getElementById(id);
         if (el) io.observe(el);
       });
@@ -1833,10 +2182,6 @@ button { font: inherit; color: inherit; }
     $("#team-filters").addEventListener("click", (e) => {
       const b = e.target.closest("[data-filter-chip]");
       if (b) setFilter(b.dataset.filterChip);
-    });
-    document.addEventListener("click", (e) => {
-      const a = e.target.closest("a[data-filter]");
-      if (a) setFilter(a.dataset.filter);
     });
   }
 
@@ -1857,10 +2202,10 @@ button { font: inherit; color: inherit; }
   renderHeader();
   renderHero();
   renderServices();
+  renderOffers();
+  renderPrices();
   renderTeam();
   renderVisit();
-  renderInsurance();
-  renderReviews();
   renderLocation();
   renderFooter();
   initBooking();
@@ -1868,6 +2213,17 @@ button { font: inherit; color: inherit; }
   initFilters();
   initBio();
   initReveal();
+  initPrices();
+  window.b2wBooking({
+    tel: telHref,
+    load: () => ({
+      people: C.clinicians.map((c) => ({ id: String(c.staffId), name: c.name, role: c.role })),
+      services: C.services.map((s) => ({
+        id: String(s.discipline), name: s.name, surcharge: s.surcharge,
+        treatments: s.treatments.map((t) => ({ key: String(t.id), id: String(t.id), name: t.name, min: `${t.min} min`, price: t.price, note: t.note, call: Boolean(t.callToBook), who: t.staff.map((id) => bookName(C.clinicians.find((c) => c.id === id))) }))
+      }))
+    })
+  });
 })();
 </script>
 </body>
