@@ -1,6 +1,6 @@
 # Back 2 Well-Being: Alder & Stone design
 
-Design preview: a single page in green and clay, with a booking window.
+Design preview: a single page in taupe and clay with the clinic's logo, and a booking window.
 
 https://apb05.github.io/alder-stone-clinic/
 
